@@ -1,20 +1,21 @@
 POINT DE LA MI-JOURNÉE
-Aversion au risque : le S&P 500 cède 4,85 % sur cinq séances et le VIX bondit de 26,5 %.
+Marchés sans direction tranchée : le S&P 500 affiche −3,16 % sur cinq séances, le VIX −11,4 % sur la dernière.
 
 Biais baissier à confirmer. Probabilités expérimentales à un horizon de une à cinq séances : hausse 18 %, zone centrale 27 %, baisse 55 %. Elles sont issues d'une règle simple et n'ont pas été calibrées statistiquement.
 
-Édition du vendredi 11 décembre 2026, 06:46 (heure de Madagascar). Lecture estimée : 21 min.
+Édition du samedi 12 décembre 2026, 06:39 (heure de Madagascar). Lecture estimée : 21 min.
 
 
 L'ESSENTIEL
 (lecture : 1 min)
 
-- Actions américaines : S&P 500 −2,91 % sur la séance et −4,85 % sur cinq séances ; Nasdaq −3,03 % puis −5,81 %.
-- Le VIX, mesure de la volatilité implicite attendue du S&P 500, s'établit à 26,23 : niveau de tension : la demande de protection est élevée. Attention toutefois : il bondit de +26,53 % sur la dernière séance disponible, mouvement rapide qui signale une remontée nette de la demande de protection malgré un niveau encore sous 20.
-- Taux : le rendement américain à 10 ans s'établit à 4,929 % (−0,8 point de base) ; l'indice du dollar est à 105,65 (+0,96 %).
-- Matières premières : Brent crude oil futures −1,47 %, or −3,32 % sur la séance.
-- Crypto : bitcoin à 46 533 dollars (−7,71 % sur 24 heures).
-- Mouvements de fond à surveiller : Natural gas futures +10,19 % sur cinq séances et +22,33 % sur un mois ; Technology Select Sector SPDR ETF −7,71 % sur cinq séances et −8,71 % sur un mois ; Caterpillar −11,06 % sur cinq séances et −9,30 % sur un mois.
+- Actions américaines : S&P 500 +0,28 % sur la séance et −3,16 % sur cinq séances ; Nasdaq +1,09 % puis −2,48 %.
+- Le VIX, mesure de la volatilité implicite attendue du S&P 500, s'établit à 23,25 : niveau de tension : la demande de protection est élevée. Variation sur la séance : −11,36 %.
+- Taux : le rendement américain à 10 ans s'établit à 4,883 % (−4,5 points de base) ; l'indice du dollar est à 105,49 (−0,17 %).
+- Matières premières : Brent crude oil futures −8,25 %, or +0,20 % sur la séance.
+- Crypto : bitcoin à 47 457 dollars (+1,24 % sur 24 heures).
+- Mouvements de fond à surveiller : Energy Select Sector SPDR ETF −6,50 % sur cinq séances et −7,18 % sur un mois ; Broadcom +10,60 % sur cinq séances ; Brent crude oil futures −9,70 % sur cinq séances et −10,80 % sur un mois.
+- Les marchés d'actions, de taux et de change sont fermés ce week-end : les cours ci-dessous datent de la dernière séance et seule la crypto cote en continu.
 
 
 DEPUIS LE RAPPORT PRÉCÉDENT
@@ -24,36 +25,35 @@ Ce point ne répète pas ce qui n'a pas changé : voici les instruments dont le 
 
 Changements depuis le rapport précédent
 Instrument | Dernier | Depuis le précédent rapport
-VIX volatility index (^VIX) | 26,23 | +7,90 %
-Silver futures (SI=F) | 42,78 | −4,12 %
-SAP (SAP.DE) | 193,22 | +3,55 %
-Natural gas futures (NG=F) | 4,0320 | +3,44 %
-Samsung Electronics (005930.KS) | 176 600,00 | −3,18 %
-Fidelity 500 Index Fund (FXAIX) | 245,36 | −2,91 %
-Vanguard 500 Index Fund Admiral Shares (VFIAX) | 651,68 | −2,91 %
-KOSPI (^KS11) | 5 112,58 | −2,82 %
-XRP (XRP-USD) | 0,7772 | −2,67 %
-Solana (SOL-USD) | 57,75 | −2,52 %
+Samsung Electronics (005930.KS) | 175 900,00 | −5,89 %
+KOSPI (^KS11) | 5 064,32 | −5,36 %
+TotalEnergies (TTE.PA) | 79,77 | +4,78 %
+Nikkei 225 (^N225) | 57 564,61 | −3,76 %
+Vanguard Total Stock Market Index Fund Admiral Shares (VTSAX) | 169,58 | −2,69 %
+ASML (ASML.AS) | 1 185,00 | −2,45 %
+SAP (SAP.DE) | 186,60 | +1,90 %
+Vanguard Emerging Markets Stock Index Fund Admiral Shares (VEMAX) | 44,10 | −1,87 %
+Vanguard Wellington Fund (VWELX) | 44,87 | −1,62 %
+Natural gas futures (NG=F) | 4,0010 | −1,57 %
 
 
 RÉGIME DE MARCHÉ
 (lecture : 1 min)
 
-Notre règle de lecture croise le momentum des grands indices américains et le mouvement du VIX pour dégager un diagnostic : biais baissier à confirmer (score −6).
+Notre règle de lecture croise le momentum des grands indices américains et le mouvement du VIX pour dégager un diagnostic : biais baissier à confirmer (score −3).
 
 Hausse 18 % ; zone centrale 27 % ; baisse 55 %.
 Probabilités expérimentales, non calibrées. La zone centrale désigne un mouvement du S&P 500 inférieur à une demi-volatilité quotidienne, dans un sens ou dans l'autre.
 
-- S&P 500 en baisse sur cinq séances (−4,85 %).
-- Nasdaq en baisse sur cinq séances (−5,81 %).
-- VIX en hausse marquée sur la dernière séance (+26,53 %).
+- S&P 500 en baisse sur cinq séances (−3,16 %).
+- Nasdaq en baisse sur cinq séances (−2,48 %).
+- VIX en net recul sur la dernière séance (−11,36 %).
 
 Interactions entre marchés :
 - Les grands indices US ont reculé sur cinq séances : momentum récent négatif, sans que cela suffise à établir une prévision directionnelle.
-- Le VIX a fortement progressé sur la dernière séance disponible : surveiller une hausse de l'aversion au risque.
-- Bitcoin : variation de la dernière séance disponible −7,71 %; la crypto cote en continu, contrairement à la plupart des marchés traditionnels.
+- Bitcoin : variation de la dernière séance disponible +1,24 %; la crypto cote en continu, contrairement à la plupart des marchés traditionnels.
 
-Les cours ne sont pas synchronisés (09/12 : 4 instruments; 10/12 : 71 instruments; 11/12 : 22 instruments). Les comparaisons entre marchés portent sur des séances différentes et ne permettent pas, à elles seules, d'établir une réaction simultanée.
+Les cours ne sont pas synchronisés (10/12 : 4 instruments; 11/12 : 84 instruments; 12/12 : 9 instruments). Les comparaisons entre marchés portent sur des séances différentes et ne permettent pas, à elles seules, d'établir une réaction simultanée.
 
 Tableau de bord macroéconomique :
 Indicateurs macroéconomiques
@@ -61,11 +61,11 @@ Indicateur | Valeur | Observation du | Variation vs observation précédente | S
 Indice CPI-U non désaisonnalisé (BLS) | 336,0 (inflation sur un an : +3,68 %) | 2026-11-01 | −1,47 pt d'indice | BLS — source officielle de repli
 Taux de chômage américain (BLS) | 4,00 % | 2026-11-01 | −0,10 pt de % | BLS — source officielle de repli
 Emploi salarié non agricole (BLS) | 159 209 milliers | 2026-11-01 | −6,00 milliers | BLS — source officielle de repli
-Taux effectif des fonds fédéraux | 3,89 % | 2026-12-09 | 0,00 pt de % | NY Fed
-Rendement du Treasury à 2 ans | 4,78 % | 2026-12-10 | 0,00 pt de % | Trésor américain
-Rendement du Treasury à 10 ans | 4,93 % | 2026-12-10 | +0,01 pt de % | Trésor américain
-Anticipations d'inflation à 10 ans (breakeven, nominal moins réel) | 2,13 % | 2026-12-10 | +0,02 pt de % | Trésor américain
-Taux de la facilité de dépôt de la BCE | 2,50 % | 2026-12-11 | 0,00 pt de % | BCE
+Taux effectif des fonds fédéraux | 4,14 % | 2026-12-10 | +0,25 pt de % | NY Fed
+Rendement du Treasury à 2 ans | 4,74 % | 2026-12-11 | −0,04 pt de % | Trésor américain
+Rendement du Treasury à 10 ans | 4,88 % | 2026-12-11 | −0,05 pt de % | Trésor américain
+Anticipations d'inflation à 10 ans (breakeven, nominal moins réel) | 2,09 % | 2026-12-11 | −0,04 pt de % | Trésor américain
+Taux de la facilité de dépôt de la BCE | 2,50 % | 2026-12-12 | 0,00 pt de % | BCE
 
 Ces séries sont publiées avec un décalage (mensuel pour l'inflation et l'emploi) : elles décrivent le fond de l'économie, pas la séance du jour.
 
@@ -79,32 +79,32 @@ Aucun événement n'est répertorié pour les 14 prochains jours dans notre cale
 FAITS MARQUANTS
 (lecture : 1 min)
 
-* Sullivan: Four power-related stocks to play the next stage of the AI buildout
-  CNBC — énergie, Thu, 10 Dec 2026 17:43:33 GMT
-  That said, though a higher oil price is the base case, Piper does leave room for an alternative forecast, saying in part that "mysteriously" higher supply could send prices down to $77.
+* Semiannual Report on Currency and Monetary Control (Summary)
+  Bank of Japan — actualités, politique monétaire et statistiques, Fri, 11 Dec 2026 14:00:00 +0900
+  Lecture marché : Interprétation écartée : le commentaire évoquait l’IA ou les infrastructures de données, sans lien explicite établi par le titre et l'extrait. La conséquence de marché reste à vérifier dans l'article original.
+  https://www.boj.or.jp/en/mopo/diet/d_report/hanki26b.htm
+
+* U.S. naval blockade against Iran could trigger escalation as Tehran runs out of oil revenue
+  CNBC — énergie, Fri, 11 Dec 2026 20:23:20 GMT
+  A major military escalation in the Middle East would erase oil supply forecasts that have pushed crude prices lower.
+  Lecture marché : Pour l’action concernée, comparer chiffre d’affaires, bénéfice, marges et prévisions de direction aux attentes, puis regarder la réaction du cours. Une publication en hausse peut faire baisser le titre si les attentes étaient plus élevées; l’effet sur l’indice dépend du poids de l’entreprise.
+  https://www.cnbc.com/2026/12/11/iran-oil-trump-blockade-strait-hormuz.html
+
+* Nvidia CEO 'Jensen Huang was focused on one thing: cash over country,' Rep. Gottheimer says
+  CNBC — technologie, Fri, 11 Dec 2026 14:46:51 GMT
+  Huang for weeks has faced criticism that his affair with Alice Huang, a former executive of Megaspeed, a Singapore-based customer of Nvidia, had led to compromise of U.S. rules barring export of his company's advanced chips to China.
   Lecture marché : Le marché arbitre entre la croissance attendue des revenus liés à l’IA et le coût du financement des infrastructures. À suivre : prévisions de ventes, dépenses d’investissement, dette des opérateurs de centres de données et réaction des semi-conducteurs.
-  https://www.cnbc.com/2026/12/10/sullivan-power-insider-four-power-ai-stocks.html
+  https://www.cnbc.com/2026/12/11/nvidia-jensen-huang-house-intelligence-gotteheimer-chips.html
 
-* Fed votes to raise interest rates for second time this year in bid to curb inflation
-  The Guardian — actualités économiques (flux éditeur), Wed, 09 Dec 2026 22:49:18 GMT
-  In a unanimous decision, members of the central bank’s rate-setting board on Wednesday raised interest rates by a quarter-percentage point, up to a range of 4% to 4.25%.
-  Lecture marché : Les rendements modifient le coût du crédit et les valorisations. Une hausse pénalise généralement les obligations déjà émises et les actions à valorisation élevée; une détente peut les soutenir. Le prochain test est l’écart entre les données d’inflation/activité et les attentes de taux.
-  https://www.theguardian.com/business/2026/dec/09/fed-interest-rates-inflation
+* Oil prices drop to lowest level since August amid hopes of de-escalation in Iran war
+  The Guardian — actualités économiques (flux éditeur), Fri, 11 Dec 2026 10:10:35 GMT
+  Global stock markets fall over fears US will continue to raise interest rates Oil prices fell to their lowest level since August on hopes of a de-escalation of the Iran conflict, after a new push by US politicians and the ousting of…
+  https://www.theguardian.com/business/2026/dec/11/oil-prices-drop-iran-war-stock-markets-us-interest-rates
 
-* Nvidia's credit rating could be next casualty of Jensen Huang scandal
-  CNBC — marchés et investissement, Tue, 08 Dec 2026 22:56:25 GMT
-  The company announced a $3 billion equity offering on Monday to be purchased by trading and investment firm Jane Street, calming credit investors' concerns.
-  https://www.cnbc.com/2026/12/08/nvidia-credit-rating-jensen-huang.html
-
-* White House, Lisa Cook lawyer clash over evidence sharing as clock ticks before hearing
-  CNBC — actualités principales (flux éditeur), Fri, 11 Dec 2026 00:22:24 GMT
-  Only days before a committee meets to determine whether to recommend her dismissal , Federal Reserve and Trump administration officials are locked in a dispute over the terms of the hearing — including whether she has declined to attend…
-  https://www.cnbc.com/2026/12/10/lisa-cook-fed-trump-committee-hearing-evidence.html
-
-* Lawmakers slam Nvidia CEO Jensen Huang after closed-door hearing
-  CNBC — actualités principales (flux éditeur), Thu, 10 Dec 2026 22:53:34 GMT
-  In July, Chief Financial Officer Colette Kress announced a program in which Nvidia would help finance smaller cloud providers to purchase Nvidia systems in exchange for revenue sharing.
-  https://www.cnbc.com/2026/12/10/nvidia-jensen-huang-capitol-hill-classified.html
+* US stocks tumble amid fears over AI overspending and higher interest rates
+  The Guardian — actualités économiques (flux éditeur), Thu, 10 Dec 2026 22:02:47 GMT
+  New data shows inflation remained stubbornly high in November as prices increased at an annual rate of 3.7% US stocks took a tumble on Thursday amid renewed fears of AI overspending and higher interest rates, as new data showed inflation…
+  https://www.theguardian.com/business/2026/dec/10/us-inflation-remains-stubbornly-high-as-consumer-prices-rise
 
 
 POURQUOI ÇA BOUGE
@@ -112,47 +112,41 @@ POURQUOI ÇA BOUGE
 
 Mouvements à la fois inhabituels au regard de la volatilité de l'instrument et assez amples pour compter (séance, cinq séances ou un mois). Sans actualité propre trouvée, la cause n'est pas établie et le rapport s'abstient de l'inventer.
 
-Technology Select Sector SPDR ETF (XLK) : séance −4,15 % (1,2 écart-type) ; cinq séances −7,71 % (1,0 écart-type).
+Energy Select Sector SPDR ETF (XLE) : séance −4,81 % (2,6 écart-type) ; cinq séances −6,50 % (1,5 écart-type).
 
-* Sector Update: Tech Stocks Drop Late Afternoon
-  Yahoo Finance — actualités Technology Select Sector SPDR ETF, Thu, 10 Dec 2026 20:40:39 +0000
-  https://finance.yahoo.com/markets/stocks/articles/sector-tech-stocks-drop-afternoon-204039302.html
+* Sector Update: Energy Stocks Slump Friday
+  Yahoo Finance — actualités Energy Select Sector SPDR ETF, Fri, 11 Dec 2026 21:09:46 +0000
+  Energy stocks fell Friday with the NYSE Energy Sector Index tumbling 4.6% and the State Street Energ
+  https://finance.yahoo.com/energy/articles/sector-energy-stocks-slump-friday-210946132.html?.tsrc=rss
 
-Gold ETF (GLD) : séance −4,13 % (2,0 écart-type).
+Broadcom (AVGO) : séance +8,72 % (1,7 écart-type) ; cinq séances +10,60 % (0,9 écart-type).
 
-* What Gold’s Selloff Really Means for Your Retirement Portfolio
-  Yahoo Finance — actualités Gold ETF, Thu, 10 Dec 2026 18:05:00 +0000
-  SPDR Gold Shares ( NYSEARCA:GLD ), a fund that holds physical gold, fell 2.74% in this morning’s session to $343.05.
-  https://247wallst.com/personal-finance/2026/12/10/what-golds-selloff-really-means-for-your-retirement-portfolio/
+* Broadcom (AVGO) Shares Soar. Investors Cheer Over 3 Reasons
+  Yahoo Finance — actualités Broadcom, Sat, 12 Dec 2026 02:37:05 +0000
+  Broadcom extended its winning streak to a 4th consecutive session on Friday, surging 8.72 percent to close at $350.80 apiece as investors resumed buying positions supported by a stellar earnings…
+  https://finance.yahoo.com/markets/stocks/articles/broadcom-avgo-shares-soar-investors-023705008.html?.tsrc=rss
 
-Caterpillar (CAT) : séance −7,77 % (2,0 écart-type) ; cinq séances −11,06 % (1,3 écart-type).
+Brent crude oil futures (BZ=F) : séance −8,25 % (2,3 écart-type).
 
-* Stock Market Today: Dow Tanks 1,500 Points On Inflation, AI Woes; Nvidia, Caterpillar Drop
-  Yahoo Finance — actualités Caterpillar, Thu, 10 Dec 2026 21:45:41 +0000
-  The Dow Jones index sells off Thursday on the CPI inflation report.
-  https://finance.yahoo.com/m/776e7730-6ce1-3c7e-aa3f-9806f79ad674/stock-market-today%3A-dow-tanks.html?.tsrc=rss
+* Oil tumbles to four-month low over Iran peace hopes
+  Financial Times — actualités mondiales (flux éditeur), Fri, 11 Dec 2026 21:04:24 GMT
+  https://www.ft.com/content/ae1d8740-dca7-4230-ab81-7c242f0e7018?syn-25a6b1a6=1
 
-Tesla (TSLA) : cinq séances −18,10 % (1,8 écart-type).
+Nvidia (NVDA) : un mois −26,48 % (0,8 écart-type).
 
-* TSLA, SPCX Slip Overnight As Terafab, Samsung And TSMC Reportedly Vie For Chip Talent — Gary Black Sees Merger Talks Returning In Weeks
-  Yahoo Finance — actualités Tesla, Fri, 11 Dec 2026 02:47:04 +0000
-  The strategic importance of this is hard to overstate,” CEO Elon Musk said in July 2025 when he announced the $16.5 billion supply deal.
-  https://stocktwits.com/news-articles/markets/equity/tsla-spcx-terafab-samsung-tsmc-chip-talent-gary-black-merger-talks-returning-weeks/cN5FHTVR9US
+* Brad Gerstner Says Nvidia Is Trading at Under 10 Times Earnings After Its Latest Selloff
+  Yahoo Finance — actualités Nvidia, Sat, 12 Dec 2026 00:07:59 +0000
+  According to the company’s fiscal third-quarter 8-K , revenue reached $115.84 billion [ 1 ] , up 103.2% from a year earlier.
+  https://247wallst.com/investing/2026/12/11/brad-gerstner-says-nvidia-is-trading-at-under-10-times-earnings-after-its-latest-selloff/
 
-Nasdaq 100 E-mini futures (NQ=F) : séance −3,75 % (1,4 écart-type) ; cinq séances −6,44 % (1,1 écart-type).
+Tesla (TSLA) : cinq séances −14,97 % (1,5 écart-type).
 
-* US stocks tumble amid fears over AI overspending and higher interest rates
-  The Guardian — actualités économiques (flux éditeur), Thu, 10 Dec 2026 22:02:47 GMT
-  New data shows inflation remained stubbornly high in November as prices increased at an annual rate of 3.7% US stocks took a tumble on Thursday amid renewed fears of AI overspending and higher…
-  https://www.theguardian.com/business/2026/dec/10/us-inflation-remains-stubbornly-high-as-consumer-prices-rise
+* Zero To Sixty: Tesla And SpaceX Call Off Merger, Rivian Unveils Uber Robotaxi With Lost-Item Cameras And Lucid Details Sub-$50,000 Platform
+  Yahoo Finance — actualités Tesla, Sat, 12 Dec 2026 00:09:58 +0000
+  LCID shares bucked the trend this week by clocking gains when both RIVN and TSLA clocked losses.The EV sector saw a busy week as Tesla (TSLA) terminated merger talks with Elon Musk's SpaceX (SPCX)…
+  https://stocktwits.com/news-articles/markets/equity/zero-to-sixty-tesla-and-space-x-call-off-merger-rivian-unveils-uber-robotaxi-with-lost-item-cameras-and-lucid-details-sub-50-000-platform/cN5pybFR9zT
 
-Nvidia (NVDA) : cinq séances −16,60 % (1,0 écart-type) ; un mois −25,53 % (0,8 écart-type).
-
-* Dow Jones Futures Fall After Market Sell-Off; Nvidia Nears Lows As Recent Buys Buckle
-  Yahoo Finance — actualités Nvidia, Fri, 11 Dec 2026 03:36:34 +0000
-  https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-market-dives-fed-reaction-nvidia-lows/?src=A00220&yptr=yahoo
-
-Sans actualité propre dans les flux collectés, cause non établie : Natural gas futures (séance +10,53 % (2,7 écart-type)) ; KOSPI (séance −4,46 % (1,2 écart-type)).
+Sans actualité propre dans les flux collectés, cause non établie : KOSPI (séance −5,36 % (1,5 écart-type)) ; Nikkei 225 (séance −3,76 % (1,6 écart-type)) ; Natural gas futures (un mois +24,45 % (1,4 écart-type)).
 
 
 INDICES BOURSIERS
@@ -162,28 +156,28 @@ Les grands indices donnent la température du marché actions : direction, leade
 
 Instruments suivis
 Instrument | Dernier | 1 séance | 5 séances | 1 mois | 30 jours | Cours du
-VIX volatility index (^VIX) | 26,23 | +26,53 % | +42,09 % | +49,97 % | tendance | 2026-12-10
-Nifty 50 (^NSEI) | 25 559,30 | −0,62 % | −0,54 % | +1,20 % | tendance | 2026-12-11
-FTSE 100 (^FTSE) | 10 877,30 | −0,92 % | −0,45 % | +0,39 % | tendance | 2026-12-10
-Hang Seng (^HSI) | 22 149,69 | −1,23 % | −0,55 % | −7,74 % | tendance | 2026-12-11
-CAC 40 (^FCHI) | 8 260,81 | −1,37 % | −1,25 % | −0,86 % | tendance | 2026-12-10
-DAX 40 (^GDAXI) | 25 605,05 | −1,43 % | −0,80 % | −3,97 % | tendance | 2026-12-10
-Euro Stoxx 50 (^STOXX50E) | 6 120,96 | −1,44 % | −1,61 % | −4,26 % | tendance | 2026-12-10
-S&P/TSX Composite (^GSPTSE) | 34 845,65 | −2,34 % | −1,76 % | −4,30 % | tendance | 2026-12-10
-S&P/ASX 200 (^AXJO) | 8 880,50 | −2,37 % | −3,07 % | −2,91 % | tendance | 2026-12-11
-S&P 500 (^GSPC) | 7 046,57 | −2,91 % | −4,85 % | −6,31 % | tendance | 2026-12-10
-Nikkei 225 (^N225) | 58 033,40 | −2,98 % | −3,19 % | −5,25 % | tendance | 2026-12-11
-Nasdaq Composite (^IXIC) | 23 334,34 | −3,03 % | −5,81 % | −6,91 % | tendance | 2026-12-10
-Dow Jones (^DJI) | 49 148,59 | −3,13 % | −3,93 % | −5,90 % | tendance | 2026-12-10
-KOSPI (^KS11) | 5 112,58 | −4,46 % | −2,46 % | −4,31 % | tendance | 2026-12-11
+Nasdaq Composite (^IXIC) | 23 587,96 | +1,09 % | −2,48 % | −7,38 % | tendance | 2026-12-11
+Nifty 50 (^NSEI) | 25 921,80 | +0,79 % | +0,87 % | +2,64 % | tendance | 2026-12-11
+S&P 500 (^GSPC) | 7 066,17 | +0,28 % | −3,16 % | −7,26 % | tendance | 2026-12-11
+Dow Jones (^DJI) | 48 993,88 | −0,31 % | −3,48 % | −6,65 % | tendance | 2026-12-11
+CAC 40 (^FCHI) | 8 230,29 | −0,37 % | −1,40 % | −1,57 % | tendance | 2026-12-11
+S&P/TSX Composite (^GSPTSE) | 34 711,97 | −0,38 % | −2,11 % | −3,94 % | tendance | 2026-12-11
+Euro Stoxx 50 (^STOXX50E) | 6 075,43 | −0,74 % | −2,03 % | −5,06 % | tendance | 2026-12-11
+FTSE 100 (^FTSE) | 10 790,90 | −0,79 % | −1,69 % | −0,66 % | tendance | 2026-12-11
+Hang Seng (^HSI) | 22 227,41 | −0,88 % | −0,20 % | −7,42 % | tendance | 2026-12-11
+DAX 40 (^GDAXI) | 25 315,60 | −1,13 % | −2,32 % | −5,44 % | tendance | 2026-12-11
+S&P/ASX 200 (^AXJO) | 8 874,80 | −2,44 % | −3,13 % | −2,97 % | tendance | 2026-12-11
+Nikkei 225 (^N225) | 57 564,61 | −3,76 % | −3,97 % | −6,01 % | tendance | 2026-12-11
+KOSPI (^KS11) | 5 064,32 | −5,36 % | −3,38 % | −5,21 % | tendance | 2026-12-11
+VIX volatility index (^VIX) | 23,25 | −11,36 % | +7,29 % | +32,93 % | tendance | 2026-12-11
 
-Sur les 13 indices suivis, 0 progressent et 13 reculent sur la dernière séance ; la variation moyenne, non pondérée, ressort à −2,17 %. Nifty 50 mène le groupe (−0,62 %) et KOSPI ferme la marche (−4,46 %). Sur cinq séances, 0 sur 13 sont en hausse ; sur un mois, 2 sur 13.
+Sur les 13 indices suivis, 3 progressent et 10 reculent sur la dernière séance ; la variation moyenne, non pondérée, ressort à −1,08 %. Nasdaq Composite mène le groupe (+1,09 %) et KOSPI ferme la marche (−5,36 %). Sur cinq séances, 1 sur 13 sont en hausse ; sur un mois, 1 sur 13.
 
-Aux États-Unis, le S&P 500 recule nettement sur la séance (−2,91 %) et −4,85 % sur cinq séances ; le Nasdaq Composite affiche −3,03 % puis −5,81 %, le Dow Jones −3,13 % puis −3,93 %. Le Nasdaq fait moins bien que le S&P 500 de 0,96 point de pourcentage sur cinq séances : la technologie pèse sur l'ensemble.
+Aux États-Unis, le S&P 500 progresse sur la séance (+0,28 %) et −3,16 % sur cinq séances ; le Nasdaq Composite affiche +1,09 % puis −2,48 %, le Dow Jones −0,31 % puis −3,48 %. L'écart de 0,68 point de pourcentage en faveur du Nasdaq montre que la technologie tire le marché.
 
-Ailleurs dans le monde, les indices européens −1,29 % en moyenne et les indices asiatiques et océaniens −2,33 %, contre −2,91 % pour le S&P 500. Les fuseaux horaires diffèrent : les séances asiatiques précèdent les séances américaines et n'en intègrent pas encore les mouvements.
+Ailleurs dans le monde, les indices européens −0,76 % en moyenne et les indices asiatiques et océaniens −2,33 %, contre +0,28 % pour le S&P 500. Les fuseaux horaires diffèrent : les séances asiatiques précèdent les séances américaines et n'en intègrent pas encore les mouvements.
 
-Le VIX, mesure de la volatilité implicite attendue du S&P 500, s'établit à 26,23 : niveau de tension : la demande de protection est élevée. Attention toutefois : il bondit de +26,53 % sur la dernière séance disponible, mouvement rapide qui signale une remontée nette de la demande de protection malgré un niveau encore sous 20.
+Le VIX, mesure de la volatilité implicite attendue du S&P 500, s'établit à 23,25 : niveau de tension : la demande de protection est élevée. Variation sur la séance : −11,36 %.
 
 À la une pour cet univers :
 * US stocks tumble amid fears over AI overspending and higher interest rates
@@ -199,14 +193,14 @@ Les contrats à terme cotent presque en continu : ils signalent l'humeur à l'ou
 
 Instruments suivis
 Instrument | Dernier | 1 séance | 5 séances | 1 mois | 30 jours | Cours du
-S&P 500 E-mini futures (ES=F) | 7 037,25 | −3,12 % | −5,10 % | −6,72 % | tendance | 2026-12-10
-Dow Jones E-mini futures (YM=F) | 49 109,00 | −3,32 % | −4,16 % | −6,13 % | tendance | 2026-12-10
-Russell 2000 E-mini futures (RTY=F) | 2 647,10 | −3,35 % | −4,87 % | −6,43 % | tendance | 2026-12-10
-Nasdaq 100 E-mini futures (NQ=F) | 25 875,25 | −3,75 % | −6,44 % | −7,04 % | tendance | 2026-12-10
+Nasdaq 100 E-mini futures (NQ=F) | 26 348,50 | +1,28 % | −2,19 % | −7,46 % | tendance | 2026-12-11
+S&P 500 E-mini futures (ES=F) | 7 082,75 | +0,42 % | −3,04 % | −7,30 % | tendance | 2026-12-11
+Dow Jones E-mini futures (YM=F) | 49 102,00 | −0,17 % | −3,36 % | −6,61 % | tendance | 2026-12-11
+Russell 2000 E-mini futures (RTY=F) | 2 650,20 | −0,18 % | −4,45 % | −7,13 % | tendance | 2026-12-11
 
-Sur les 4 contrats suivis, 0 progressent et 4 reculent sur la dernière séance ; la variation moyenne, non pondérée, ressort à −3,38 %. S&P 500 E-mini futures mène le groupe (−3,12 %) et Nasdaq 100 E-mini futures ferme la marche (−3,75 %). Sur cinq séances, 0 sur 4 sont en hausse ; sur un mois, 0 sur 4.
+Sur les 4 contrats suivis, 2 progressent et 2 reculent sur la dernière séance ; la variation moyenne, non pondérée, ressort à +0,34 %. Nasdaq 100 E-mini futures mène le groupe (+1,28 %) et Russell 2000 E-mini futures ferme la marche (−0,18 %). Sur cinq séances, 0 sur 4 sont en hausse ; sur un mois, 0 sur 4.
 
-Comparaison avec le marché au comptant : S&P 500 : contrat −3,12 % contre −2,91 % pour l'indice ; Nasdaq : contrat −3,75 % contre −3,03 % pour l'indice (écart de 0,72 point de pourcentage, les contrats annoncent un départ plus faible) ; Dow Jones : contrat −3,32 % contre −3,13 % pour l'indice. Un écart peut venir de l'heure de clôture ou d'un mouvement survenu après la fin de la séance : il se lit à l'ouverture, pas avant.
+Comparaison avec le marché au comptant : S&P 500 : contrat +0,42 % contre +0,28 % pour l'indice ; Nasdaq : contrat +1,28 % contre +1,09 % pour l'indice ; Dow Jones : contrat −0,17 % contre −0,31 % pour l'indice. Un écart peut venir de l'heure de clôture ou d'un mouvement survenu après la fin de la séance : il se lit à l'ouverture, pas avant.
 
 Aucune nouvelle suffisamment ciblée n'a été identifiée dans les flux collectés ; ce silence ne dit rien du risque.
 
@@ -218,35 +212,35 @@ Les valeurs individuelles révèlent ce que les indices moyennent : leadership s
 
 Instruments suivis
 Instrument | Dernier | 1 séance | 5 séances | 1 mois | 30 jours | Cours du
-Broadcom (AVGO) | 322,66 | +1,99 % | −6,23 % | −2,81 % | tendance | 2026-12-10
-SAP (SAP.DE) | 193,22 | +1,19 % | +2,19 % | −7,97 % | tendance | 2026-12-09
-TotalEnergies (TTE.PA) | 80,89 | +0,53 % | −1,65 % | +3,44 % | tendance | 2026-12-09
-LVMH (MC.PA) | 395,85 | +0,20 % | +0,10 % | +0,11 % | tendance | 2026-12-09
-Toyota Motor (7203.T) | 3 369,00 | −0,12 % | −3,02 % | −1,92 % | tendance | 2026-12-11
-Meta Platforms (META) | 649,34 | −0,28 % | +3,48 % | +1,24 % | tendance | 2026-12-10
-Tesla (TSLA) | 347,87 | −0,33 % | −18,10 % | −8,40 % | tendance | 2026-12-10
-Walmart (WMT) | 124,62 | −1,27 % | −1,13 % | −0,74 % | tendance | 2026-12-10
-Costco (COST) | 1 066,32 | −1,38 % | −2,64 % | +2,83 % | tendance | 2026-12-10
-Exxon Mobil (XOM) | 161,01 | −1,41 % | −0,22 % | −1,49 % | tendance | 2026-12-10
-Tencent (0700.HK) | 343,80 | −1,60 % | +2,81 % | −13,79 % | tendance | 2026-12-11
-ASML (ASML.AS) | 1 200,00 | −1,88 % | −0,63 % | −11,83 % | tendance | 2026-12-09
-Bank of America (BAC) | 45,32 | −2,41 % | −3,92 % | −9,97 % | tendance | 2026-12-10
-Eli Lilly (LLY) | 1 369,98 | −2,68 % | −1,51 % | −4,23 % | tendance | 2026-12-10
-Amazon (AMZN) | 249,89 | −2,97 % | −3,44 % | −7,75 % | tendance | 2026-12-10
-JPMorgan Chase (JPM) | 303,18 | −3,04 % | −5,52 % | −11,37 % | tendance | 2026-12-10
-Apple (AAPL) | 341,43 | −3,08 % | −1,56 % | −1,96 % | tendance | 2026-12-10
-Microsoft (MSFT) | 441,60 | −3,56 % | −5,46 % | −17,01 % | tendance | 2026-12-10
-Alphabet (GOOGL) | 271,98 | −3,74 % | −6,69 % | −5,29 % | tendance | 2026-12-10
-TSMC (ADR) (TSM) | 324,26 | −4,73 % | −13,50 % | −17,96 % | tendance | 2026-12-10
-Nvidia (NVDA) | 125,57 | −5,46 % | −16,60 % | −25,53 % | tendance | 2026-12-10
-Samsung Electronics (005930.KS) | 176 600,00 | −5,51 % | −6,46 % | −15,10 % | tendance | 2026-12-11
-Caterpillar (CAT) | 530,20 | −7,77 % | −11,06 % | −9,30 % | tendance | 2026-12-10
+Broadcom (AVGO) | 350,80 | +8,72 % | +10,60 % | +1,62 % | tendance | 2026-12-11
+Meta Platforms (META) | 687,34 | +5,85 % | +9,85 % | +9,32 % | tendance | 2026-12-11
+TSMC (ADR) (TSM) | 330,97 | +2,07 % | −7,37 % | −19,68 % | tendance | 2026-12-11
+Nvidia (NVDA) | 127,53 | +1,56 % | −8,13 % | −26,48 % | tendance | 2026-12-11
+Amazon (AMZN) | 252,39 | +1,00 % | −0,84 % | −5,18 % | tendance | 2026-12-11
+Tesla (TSLA) | 349,17 | +0,37 % | −14,97 % | −10,66 % | tendance | 2026-12-11
+Eli Lilly (LLY) | 1 374,86 | +0,36 % | −3,46 % | −4,23 % | tendance | 2026-12-11
+Bank of America (BAC) | 45,33 | +0,02 % | −3,14 % | −9,93 % | tendance | 2026-12-11
+Caterpillar (CAT) | 530,00 | −0,04 % | −9,62 % | −11,90 % | tendance | 2026-12-11
+JPMorgan Chase (JPM) | 302,90 | −0,09 % | −4,70 % | −11,79 % | tendance | 2026-12-11
+Walmart (WMT) | 124,17 | −0,16 % | −1,85 % | −1,00 % | tendance | 2026-12-11
+Toyota Motor (7203.T) | 3 365,00 | −0,24 % | −3,14 % | −2,04 % | tendance | 2026-12-11
+Microsoft (MSFT) | 439,91 | −0,38 % | −2,24 % | −15,42 % | tendance | 2026-12-11
+Tencent (0700.HK) | 347,20 | −0,63 % | +3,83 % | −12,94 % | tendance | 2026-12-11
+Apple (AAPL) | 338,65 | −0,81 % | −2,09 % | −4,70 % | tendance | 2026-12-11
+Alphabet (GOOGL) | 268,85 | −1,15 % | −5,72 % | −8,31 % | tendance | 2026-12-11
+ASML (ASML.AS) | 1 185,00 | −1,25 % | −6,24 % | −15,59 % | tendance | 2026-12-10
+TotalEnergies (TTE.PA) | 79,77 | −1,38 % | −1,42 % | +0,50 % | tendance | 2026-12-10
+Costco (COST) | 1 048,88 | −1,64 % | −5,08 % | −0,85 % | tendance | 2026-12-11
+LVMH (MC.PA) | 386,70 | −2,31 % | −3,03 % | −2,72 % | tendance | 2026-12-10
+SAP (SAP.DE) | 186,60 | −3,43 % | +0,31 % | −11,54 % | tendance | 2026-12-10
+Exxon Mobil (XOM) | 152,54 | −5,26 % | −6,01 % | −7,92 % | tendance | 2026-12-11
+Samsung Electronics (005930.KS) | 175 900,00 | −5,89 % | −6,83 % | −15,43 % | tendance | 2026-12-11
 
-Sur les 23 valeurs suivies, 4 progressent et 19 reculent sur la dernière séance ; la variation moyenne, non pondérée, ressort à −2,14 %. Broadcom mène le groupe (+1,99 %) et Caterpillar ferme la marche (−7,77 %). Sur cinq séances, 4 sur 23 sont en hausse ; sur un mois, 4 sur 23.
+Sur les 23 valeurs suivies, 8 progressent et 15 reculent sur la dernière séance ; la variation moyenne, non pondérée, ressort à −0,20 %. Broadcom mène le groupe (+8,72 %) et Samsung Electronics ferme la marche (−5,89 %). Sur cinq séances, 4 sur 23 sont en hausse ; sur un mois, 3 sur 23.
 
-Par région, la variation moyenne de séance est de : américaines −2,49 % (15 valeurs) ; européennes +0,01 % (4 valeurs) ; asiatiques −2,99 % (4 valeurs). L'échantillon est restreint (une trentaine de valeurs phares) : il illustre la tendance des grandes capitalisations, pas celle de tout le marché.
+Par région, la variation moyenne de séance est de : américaines +0,56 % (15 valeurs) ; européennes −2,09 % (4 valeurs) ; asiatiques −1,17 % (4 valeurs). L'échantillon est restreint (une trentaine de valeurs phares) : il illustre la tendance des grandes capitalisations, pas celle de tout le marché.
 
-Les mouvements les plus inhabituels par rapport à la volatilité propre de chaque titre : Caterpillar (−7,77 %, soit −2,0 écart-type) ; Apple (−3,08 %, soit −1,9 écart-type) ; JPMorgan Chase (−3,04 %, soit −1,7 écart-type).
+Les mouvements les plus inhabituels par rapport à la volatilité propre de chaque titre : Exxon Mobil (−5,26 %, soit −2,8 écart-type) ; Meta Platforms (+5,85 %, soit +2,0 écart-type) ; Broadcom (+8,72 %, soit +1,7 écart-type).
 
 Apple, dernier trimestre publié à la SEC (clôturé le 2026-09-26) : chiffre d'affaires +11,7 % sur un an, bénéfice par action dilué +28,7 %, marge opérationnelle de 31,1 %. Ce sont des chiffres publiés, pas des surprises par rapport au consensus.
 
@@ -264,7 +258,11 @@ Tesla, dernier trimestre publié à la SEC (clôturé le 2026-09-30) : chiffre d
 
 Broadcom, dernier trimestre publié à la SEC (clôturé le 2026-08-02) : chiffre d'affaires +85,5 % sur un an, bénéfice par action dilué +215,3 %, marge opérationnelle de 53,9 %. Ce sont des chiffres publiés, pas des surprises par rapport au consensus.
 
-Aucune nouvelle suffisamment ciblée n'a été identifiée dans les flux collectés ; ce silence ne dit rien du risque.
+À la une pour cet univers :
+* U.S. naval blockade against Iran could trigger escalation as Tehran runs out of oil revenue
+  CNBC — énergie, Fri, 11 Dec 2026 20:23:20 GMT
+  A major military escalation in the Middle East would erase oil supply forecasts that have pushed crude prices lower.
+  https://www.cnbc.com/2026/12/11/iran-oil-trump-blockade-strait-hormuz.html
 
 
 MATIÈRES PREMIÈRES
@@ -274,37 +272,41 @@ MATIÈRES PREMIÈRES
 
 Instruments suivis
 Instrument | Dernier | 1 séance | 5 séances | 1 mois | 30 jours | Cours du
-Natural gas futures (NG=F) | 4,0320 | +10,53 % | +10,19 % | +22,33 % | tendance | 2026-12-10
-Wheat futures (ZW=F) | 559,00 | +3,61 % | −0,45 % | −5,69 % | tendance | 2026-12-10
-Corn futures (ZC=F) | 443,25 | +0,91 % | −1,50 % | −1,28 % | tendance | 2026-12-10
-Soybean futures (ZS=F) | 1 264,50 | −0,39 % | +0,20 % | +3,27 % | tendance | 2026-12-10
-Coffee futures (KC=F) | 275,10 | −1,31 % | −0,09 % | +1,36 % | tendance | 2026-12-10
-Brent crude oil futures (BZ=F) | 88,38 | −1,47 % | −4,91 % | −3,40 % | tendance | 2026-12-10
-Copper futures (HG=F) | 5,4855 | −1,67 % | −2,36 % | −11,80 % | tendance | 2026-12-10
-WTI crude oil futures (CL=F) | 80,12 | −2,30 % | −5,03 % | −6,88 % | tendance | 2026-12-10
-Gold futures (GC=F) | 3 675,70 | −3,32 % | −2,52 % | −8,80 % | tendance | 2026-12-10
-Silver futures (SI=F) | 42,78 | −5,90 % | −6,84 % | −16,27 % | tendance | 2026-12-10
+Wheat futures (ZW=F) | 560,00 | +3,51 % | +0,45 % | −6,59 % | tendance | 2026-12-11
+Corn futures (ZC=F) | 444,50 | +2,95 % | 0,00 % | −0,78 % | tendance | 2026-12-11
+Natural gas futures (NG=F) | 4,0010 | +0,68 % | +11,64 % | +24,45 % | tendance | 2026-12-11
+Copper futures (HG=F) | 5,4885 | +0,25 % | −1,60 % | −12,53 % | tendance | 2026-12-11
+Gold futures (GC=F) | 3 753,40 | +0,20 % | −0,79 % | −6,18 % | tendance | 2026-12-11
+Silver futures (SI=F) | 43,88 | −0,04 % | −3,94 % | −15,41 % | tendance | 2026-12-11
+Soybean futures (ZS=F) | 1 264,75 | −0,57 % | +0,54 % | +2,91 % | tendance | 2026-12-11
+Coffee futures (KC=F) | 269,50 | −3,60 % | −0,90 % | +0,19 % | tendance | 2026-12-11
+WTI crude oil futures (CL=F) | 76,95 | −6,06 % | −7,46 % | −11,07 % | tendance | 2026-12-11
+Brent crude oil futures (BZ=F) | 82,74 | −8,25 % | −9,70 % | −10,80 % | tendance | 2026-12-11
 
-Sur les 10 matières premières suivies, 3 progressent et 7 reculent sur la dernière séance ; la variation moyenne, non pondérée, ressort à −0,13 %. Natural gas futures mène le groupe (+10,53 %) et Silver futures ferme la marche (−5,90 %). Sur cinq séances, 2 sur 10 sont en hausse ; sur un mois, 3 sur 10.
+Sur les 10 matières premières suivies, 5 progressent et 5 reculent sur la dernière séance ; la variation moyenne, non pondérée, ressort à −1,09 %. Wheat futures mène le groupe (+3,51 %) et Brent crude oil futures ferme la marche (−8,25 %). Sur cinq séances, 3 sur 10 sont en hausse ; sur un mois, 3 sur 10.
 
-Énergie : le Brent cote 88,38 dollars (−1,47 %) et le WTI 80,12 dollars (−2,30 %) ; l'écart Brent–WTI est de 8,26 dollars le baril. Un écart qui s'élargit signale une tension propre au marché mondial plutôt qu'américain.
+Énergie : le Brent cote 82,74 dollars (−8,25 %) et le WTI 76,95 dollars (−6,06 %) ; l'écart Brent–WTI est de 5,79 dollars le baril. Un écart qui s'élargit signale une tension propre au marché mondial plutôt qu'américain.
 
-Métaux : le rapport or/argent s'établit à 85,9 (une hausse du ratio traduit une préférence pour le refuge sur le métal industriel) ; l'or recule nettement (−3,32 %) ; le cuivre, baromètre de la demande industrielle, recule nettement (−1,67 %).
+Métaux : le rapport or/argent s'établit à 85,5 (une hausse du ratio traduit une préférence pour le refuge sur le métal industriel) ; l'or progresse (+0,20 %) ; le cuivre, baromètre de la demande industrielle, progresse (+0,25 %).
 
-Produits agricoles : variation moyenne de +0,70 % sur la séance pour 4 contrats (maïs, blé, soja, café).
+Produits agricoles : variation moyenne de +0,57 % sur la séance pour 4 contrats (maïs, blé, soja, café).
 
 À la une pour cet univers :
-* Standard Chartered: Strategic Stockpiling Putting a Floor Under Oil in 2027
-  OilPrice — pétrole et énergie (flux éditeur), Thu, 10 Dec 2026 19:00:00 -0600
-  Standard Chartered expects oil and copper prices to keep falling into 2027, yet the bank's analysts see refiners and metal importers still paying heavily to get physical supply. Saudi Aramco has given Asian buyers its deepest discount on Arab Light since 2003, at $8 a barrel under the Oman/Dubai average for January, and the bank thinks higher tanker rates could wipe that discount out.
-  Lecture marché : La portée de cette nouvelle dépend de ses détails et de la surprise par rapport aux attentes. Identifier les entreprises ou pays concernés, puis vérifier la réaction des prix et les prochaines données qui confirmeraient ou invalideraient l’interprétation.
-  https://oilprice.com/Energy/Crude-Oil/Standard-Chartered-Strategic-Stockpiling-Putting-a-Floor-Under-Oil-in-2027.html
+* Oil prices drop to lowest level since August amid hopes of de-escalation in Iran war
+  The Guardian — actualités économiques (flux éditeur), Fri, 11 Dec 2026 10:10:35 GMT
+  Global stock markets fall over fears US will continue to raise interest rates Oil prices fell to their lowest level since August on hopes of a de-escalation of the Iran conflict, after a new push by US politicians and the ousting of Benjamin Netanyahu as Israel’s prime minister. The US House of Representatives approved a resolution on Thursday for a fourth time seeking to stop the US-Israeli war on Iran unless Congress authorises hostilities.
+  Lecture marché : Le pétrole transmet le choc aux anticipations d’inflation, aux coûts de transport et aux marges. Les producteurs peuvent en bénéficier; les compagnies aériennes, consommateurs et pays importateurs sont plus exposés. Vérifier si le mouvement vient d’une rupture d’offre durable ou d’une prime géopolitique.
+  https://www.theguardian.com/business/2026/dec/11/oil-prices-drop-iran-war-stock-markets-us-interest-rates
 
-* Costco says it’s using tariff refunds to cut prices on steaks and coffee, but the benefits could be running out
-  MarketWatch — à la une (flux éditeur), Thu, 10 Dec 2026 23:32:00 GMT
-  Costco said it had received $489 million so far in refunds from Trump’s emergency-powers tariffs, or 90% of the refunds expected.
-  Lecture marché : Les effets passent par les entreprises exposées aux échanges, les coûts d’importation et les chaînes d’approvisionnement, puis les devises et matières premières. Identifier la mesure exacte, son calendrier et les représailles éventuelles avant d’en déduire un scénario.
-  https://www.marketwatch.com/story/costco-says-its-using-tariff-refunds-to-cut-prices-on-steaks-and-coffee-but-the-benefits-could-be-running-out-9269682d?mod=mw_rss_topstories
+* The Harsh Economics Behind Venezuela’s Oil Comeback
+  OilPrice — pétrole et énergie (flux éditeur), Fri, 11 Dec 2026 17:00:00 -0600
+  Lecture marché : Interprétation écartée : le commentaire évoquait le pétrole, sans lien explicite établi par le titre et l'extrait. La conséquence de marché reste à vérifier dans l'article original.
+  https://oilprice.com/Energy/Energy-General/The-Harsh-Economics-Behind-Venezuelas-Oil-Comeback.html
+
+* Oil tumbles to four-month low over Iran peace hopes
+  Financial Times — actualités mondiales (flux éditeur), Fri, 11 Dec 2026 21:04:24 GMT
+  Lecture marché : Le résumé disponible ne correspond pas suffisamment à l'entité du titre; aucune conséquence de marché n'est attribuée sans vérifier l'article original.
+  https://www.ft.com/content/ae1d8740-dca7-4230-ab81-7c242f0e7018?syn-25a6b1a6=1
 
 
 DEVISES
@@ -314,25 +316,28 @@ Le change arbitre entre écarts de taux, croissance relative et demande de valeu
 
 Instruments suivis
 Instrument | Dernier | 1 séance | 5 séances | 1 mois | 30 jours | Cours du
-USD/CHF (USDCHF=X) | 0,8648 | +1,33 % | +1,39 % | +3,90 % | tendance | 2026-12-11
-US Dollar Index (DX-Y.NYB) | 105,65 | +0,96 % | +0,58 % | +3,35 % | tendance | 2026-12-10
-USD/CAD (USDCAD=X) | 1,4410 | +0,84 % | +0,96 % | +1,14 % | tendance | 2026-12-11
-USD/JPY (USDJPY=X) | 161,60 | +0,32 % | +0,42 % | +1,17 % | tendance | 2026-12-11
-USD/INR (USDINR=X) | 92,72 | +0,24 % | +0,51 % | −1,04 % | tendance | 2026-12-11
-USD/CNY (USDCNY=X) | 6,6802 | +0,09 % | +0,30 % | +0,15 % | tendance | 2026-12-11
-EUR/GBP (EURGBP=X) | 0,8346 | +0,01 % | +0,08 % | −0,12 % | tendance | 2026-12-11
-EUR/USD (EURUSD=X) | 1,0771 | −1,11 % | −0,39 % | −2,92 % | tendance | 2026-12-11
-GBP/USD (GBPUSD=X) | 1,2902 | −1,14 % | −0,49 % | −2,82 % | tendance | 2026-12-11
-NZD/USD (NZDUSD=X) | 0,5348 | −1,65 % | −0,76 % | −3,87 % | tendance | 2026-12-11
-AUD/USD (AUDUSD=X) | 0,6491 | −1,67 % | −1,96 % | −5,15 % | tendance | 2026-12-11
+USD/CHF (USDCHF=X) | 0,8651 | +1,36 % | +1,43 % | +3,94 % | tendance | 2026-12-11
+NZD/USD (NZDUSD=X) | 0,5385 | +0,67 % | +0,12 % | −2,88 % | tendance | 2026-12-12
+AUD/USD (AUDUSD=X) | 0,6526 | +0,51 % | −0,91 % | −4,12 % | tendance | 2026-12-12
+USD/JPY (USDJPY=X) | 161,56 | +0,29 % | +0,39 % | +1,14 % | tendance | 2026-12-11
+USD/CNY (USDCNY=X) | 6,6762 | −0,03 % | +0,09 % | +0,09 % | tendance | 2026-12-12
+EUR/GBP (EURGBP=X) | 0,8337 | −0,10 % | −0,02 % | −0,23 % | tendance | 2026-12-11
+US Dollar Index (DX-Y.NYB) | 105,49 | −0,17 % | +0,57 % | +2,51 % | tendance | 2026-12-11
+USD/CAD (USDCAD=X) | 1,4382 | −0,17 % | +1,07 % | +0,85 % | tendance | 2026-12-12
+USD/INR (USDINR=X) | 92,42 | −0,35 % | −0,59 % | −1,72 % | tendance | 2026-12-12
+GBP/USD (GBPUSD=X) | 1,2908 | −1,09 % | −0,45 % | −2,78 % | tendance | 2026-12-11
+EUR/USD (EURUSD=X) | 1,0762 | −1,19 % | −0,47 % | −3,00 % | tendance | 2026-12-11
 
-Sur les 10 paires suivies, 6 progressent et 4 reculent sur la dernière séance ; la variation moyenne, non pondérée, ressort à −0,27 %. USD/CHF mène le groupe (+1,33 %) et AUD/USD ferme la marche (−1,67 %). Sur cinq séances, 6 sur 10 sont en hausse ; sur un mois, 4 sur 10.
+Sur les 10 paires suivies, 4 progressent et 6 reculent sur la dernière séance ; la variation moyenne, non pondérée, ressort à −0,01 %. USD/CHF mène le groupe (+1,36 %) et EUR/USD ferme la marche (−1,19 %). Sur cinq séances, 5 sur 10 sont en hausse ; sur un mois, 4 sur 10.
 
-L'indice du dollar s'établit à 105,65 (+0,96 % sur la séance, +0,58 % sur cinq séances). Face aux 9 devises mesurées contre lui, le dollar progresse contre 9 et recule contre 0 : mouvement généralisé. Attention : l'indice du dollar est daté du 10/12 alors que les paires sont datées du 11/12 : les deux lectures ne portent pas sur la même séance.
+L'indice du dollar s'établit à 105,49 (−0,17 % sur la séance, +0,57 % sur cinq séances). Face aux 9 devises mesurées contre lui, le dollar progresse contre 4 et recule contre 5 : mouvement partagé, sans tendance nette. Incohérence à noter : les paires qui composent l'indice impliquent environ +0,89 %, contre −0,17 % affichés : la cotation de l'indice est probablement décalée ; se fier aux paires.
 
-Principales paires : EUR/USD à 1,0771 (−1,11 %), GBP/USD à 1,2902 (−1,14 %), USD/JPY à 161,60 (+0,32 %). Sur le yen, le risque d'intervention officielle limite l'intérêt de poursuivre un mouvement de hausse du dollar.
+Principales paires : EUR/USD à 1,0762 (−1,19 %), GBP/USD à 1,2908 (−1,09 %), USD/JPY à 161,56 (+0,29 %). Sur le yen, le risque d'intervention officielle limite l'intérêt de poursuivre un mouvement de hausse du dollar.
 
-Aucune nouvelle suffisamment ciblée n'a été identifiée dans les flux collectés ; ce silence ne dit rien du risque.
+À la une pour cet univers :
+* Semiannual Report on Currency and Monetary Control (Summary)
+  Bank of Japan — actualités, politique monétaire et statistiques, Fri, 11 Dec 2026 14:00:00 +0900
+  https://www.boj.or.jp/en/mopo/diet/d_report/hanki26b.htm
 
 
 CRYPTO-MONNAIES
@@ -342,23 +347,21 @@ Les actifs numériques cotent jour et nuit, week-end compris : ils servent souve
 
 Instruments suivis
 Instrument | Dernier | 1 séance | 5 séances | 1 mois | 30 jours | Cours du
-Ethereum (ETH-USD) | 1 445,04 | −4,28 % | +8,82 % | −17,67 % | tendance | 2026-12-11
-XRP (XRP-USD) | 0,7772 | −4,72 % | +5,54 % | −19,03 % | tendance | 2026-12-11
-Solana (SOL-USD) | 57,75 | −7,43 % | +2,13 % | −20,96 % | tendance | 2026-12-11
-Bitcoin (BTC-USD) | 46 533,21 | −7,71 % | +8,17 % | −24,83 % | tendance | 2026-12-11
+Bitcoin (BTC-USD) | 47 457,01 | +1,24 % | +2,26 % | −19,29 % | tendance | 2026-12-12
+Ethereum (ETH-USD) | 1 456,42 | +0,58 % | +1,76 % | −10,07 % | tendance | 2026-12-12
+XRP (XRP-USD) | 0,7782 | −0,29 % | +1,05 % | −14,46 % | tendance | 2026-12-12
+Solana (SOL-USD) | 57,63 | −0,43 % | −5,91 % | −16,17 % | tendance | 2026-12-12
 
-Sur les 4 crypto-monnaies suivies, 0 progressent et 4 reculent sur la dernière séance ; la variation moyenne, non pondérée, ressort à −6,04 %. Ethereum mène le groupe (−4,28 %) et Bitcoin ferme la marche (−7,71 %). Sur cinq séances, 4 sur 4 sont en hausse ; sur un mois, 0 sur 4.
+Sur les 4 crypto-monnaies suivies, 2 progressent et 2 reculent sur la dernière séance ; la variation moyenne, non pondérée, ressort à +0,27 %. Bitcoin mène le groupe (+1,24 %) et Solana ferme la marche (−0,43 %). Sur cinq séances, 3 sur 4 sont en hausse ; sur un mois, 0 sur 4.
 
-Le bitcoin cote 46 533 dollars (−7,71 % sur 24 heures, +8,17 % sur cinq jours, −24,83 % sur un mois). L'ether fait mieux que le bitcoin de 0,65 point de pourcentage sur cinq jours, signe d'un appétit pour le risque plus marqué au sein du secteur.
+Le bitcoin cote 47 457 dollars (+1,24 % sur 24 heures, +2,26 % sur cinq jours, −19,29 % sur un mois). L'ether fait moins bien que le bitcoin de 0,50 point de pourcentage sur cinq jours, signe d'un appétit pour le risque moins marqué au sein du secteur.
 
-Le bitcoin (−7,71 %) et le Nasdaq (−3,03 %) vont dans le même sens sur la dernière séance. Les horaires ne se recouvrent pas (24 heures sur 24 contre une séance), et une seule séance ne suffit pas à conclure à une corrélation.
+Le bitcoin (+1,24 %) et le Nasdaq (+1,09 %) vont dans le même sens sur la dernière séance. Les horaires ne se recouvrent pas (24 heures sur 24 contre une séance), et une seule séance ne suffit pas à conclure à une corrélation.
 
 À la une pour cet univers :
-* Triple-leveraged Bitcoin ETF sheds 16.5% on first day of trading
-  Cointelegraph — crypto (flux éditeur), Fri, 11 Dec 2026 00:55:47 +0000
-  The new funds extend leveraged crypto ETF offerings beyond 2x, amplifying investors’ exposure to price swings in Bitcoin and Ether.
-  Lecture marché : Distinguer les facteurs propres au secteur (réglementation, ETF, liquidations, sécurité) du mouvement général d’appétit pour le risque. Vérifier les flux d’ETF et l’évolution simultanée du dollar, des rendements et des actifs risqués avant d’attribuer une cause.
-  https://cointelegraph.com/news/triple-leveraged-bitcoin-etf-sheds-first-day-trading?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound
+* Here’s what happened in crypto today
+  Cointelegraph — crypto (flux éditeur), Fri, 11 Dec 2026 21:57:21 +0000
+  https://cointelegraph.com/news/what-happened-in-crypto-today
 
 
 OBLIGATIONS
@@ -368,24 +371,25 @@ Les taux d'intérêt fixent le prix de l'argent : leur niveau, leur pente et leu
 
 Instruments suivis
 Instrument | Dernier | 1 séance | 5 séances | 1 mois | 30 jours | Cours du
-US Treasury 10-year note futures (ZN=F) | 106,72 | +0,16 % | +1,02 % | +0,44 % | tendance | 2026-12-10
-US Treasury bond futures (ZB=F) | 107,78 | −0,03 % | +1,53 % | +0,52 % | tendance | 2026-12-10
-US 5-year Treasury yield (^FVX) | 4,775 % | −0,06 % | −3,01 % | −0,67 % | tendance | 2026-12-10
-US 13-week Treasury bill yield (^IRX) | 4,240 % | −0,07 % | +0,64 % | +3,04 % | tendance | 2026-12-10
-US 10-year Treasury yield (^TNX) | 4,929 % | −0,16 % | −2,90 % | −1,08 % | tendance | 2026-12-10
-US 30-year Treasury yield (^TYX) | 5,303 % | −0,17 % | −2,12 % | −0,88 % | tendance | 2026-12-10
+US 13-week Treasury bill yield (^IRX) | 4,245 % | +0,12 % | +0,64 % | +3,16 % | tendance | 2026-12-11
+US Treasury 10-year note futures (ZN=F) | 106,66 | +0,07 % | +0,60 % | +0,59 % | tendance | 2026-12-11
+US Treasury bond futures (ZB=F) | 107,75 | −0,12 % | +0,97 % | +0,64 % | tendance | 2026-12-11
+US 30-year Treasury yield (^TYX) | 5,267 % | −0,68 % | −2,06 % | −1,66 % | tendance | 2026-12-11
+US 5-year Treasury yield (^FVX) | 4,734 % | −0,86 % | −2,57 % | −1,93 % | tendance | 2026-12-11
+US 10-year Treasury yield (^TNX) | 4,883 % | −0,93 % | −2,77 % | −2,30 % | tendance | 2026-12-11
 
-Courbe des taux américains : 3 mois à 4,240 % (−0,3 point de base), 5 ans à 4,775 % (−0,3 point de base), 10 ans à 4,929 % (−0,8 point de base), 30 ans à 5,303 % (−0,9 point de base).
+Courbe des taux américains : 3 mois à 4,245 % (+0,5 point de base), 5 ans à 4,734 % (−4,1 points de base), 10 ans à 4,883 % (−4,5 points de base), 30 ans à 5,267 % (−3,6 points de base).
 
-Pente de la courbe : 10 ans moins 3 mois : +69 points de base ; 30 ans moins 5 ans : +53 points de base ; 10 ans moins 2 ans (Trésor américain, 2026-12-10) : +15 points de base. Une pente négative (courbe inversée) a historiquement précédé les ralentissements ; une pente qui se redresse peut refléter des baisses de taux anticipées ou une prime de terme plus élevée : la pente seule ne tranche pas.
+Pente de la courbe : 10 ans moins 3 mois : +64 points de base ; 30 ans moins 5 ans : +53 points de base ; 10 ans moins 2 ans (Trésor américain, 2026-12-11) : +14 points de base. Une pente négative (courbe inversée) a historiquement précédé les ralentissements ; une pente qui se redresse peut refléter des baisses de taux anticipées ou une prime de terme plus élevée : la pente seule ne tranche pas.
 
-Contrats à terme sur emprunts du Trésor : US Treasury 10-year note futures +0,16 %, US Treasury bond futures −0,03 %. Le prix d'une obligation évolue à l'inverse de son rendement : un contrat qui monte correspond à des taux qui baissent.
+Contrats à terme sur emprunts du Trésor : US Treasury 10-year note futures +0,07 %, US Treasury bond futures −0,12 %. Le prix d'une obligation évolue à l'inverse de son rendement : un contrat qui monte correspond à des taux qui baissent.
 
 À la une pour cet univers :
-* Stocks are in a rocky patch as 2026 winds down. Revamp your bond holdings to boost returns
-  CNBC — marchés et investissement, Tue, 08 Dec 2026 21:49:12 GMT
-  Look to tried-and-true, high-quality bonds to cushion the ride as stocks stumble in the fourth quarter.
-  https://www.cnbc.com/2026/12/08/bond-investing-treasury-yields.html
+* Junk bond yields top 18% as CCC stress grows. What it means for fund investors
+  CNBC — marchés et investissement, Thu, 10 Dec 2026 12:42:37 GMT
+  CCC and below junk bonds are yielding over 18% as spreads widen, while higher-quality BB debt remains more resilient.
+  Lecture marché : Les rendements modifient le coût du crédit et les valorisations. Une hausse pénalise généralement les obligations déjà émises et les actions à valorisation élevée; une détente peut les soutenir. Le prochain test est l’écart entre les données d’inflation/activité et les attentes de taux.
+  https://www.cnbc.com/2026/12/04/junk-bond-ccc-yields-bond-funds.html
 
 
 ETF
@@ -395,26 +399,26 @@ Les fonds indiciels cotés permettent de lire les rotations : grandes contre pet
 
 Instruments suivis
 Instrument | Dernier | 1 séance | 5 séances | 1 mois | 30 jours | Cours du
-US Treasury 20+ year ETF (TLT) | 81,55 | +0,59 % | +2,10 % | +1,23 % | tendance | 2026-12-10
-iShares 7–10 Year Treasury ETF (IEF) | 91,52 | +0,28 % | +1,25 % | +0,90 % | tendance | 2026-12-10
-iShares Core U.S. Aggregate Bond ETF (AGG) | 96,09 | +0,19 % | +0,90 % | +0,58 % | tendance | 2026-12-10
-Vanguard Total Bond Market ETF (BND) | 71,25 | +0,17 % | +0,86 % | +0,53 % | tendance | 2026-12-10
-Investment-grade corporate bond ETF (LQD) | 103,75 | +0,09 % | +0,76 % | +0,30 % | tendance | 2026-12-10
-High-yield corporate bond ETF (HYG) | 75,95 | −0,51 % | −0,50 % | −1,08 % | tendance | 2026-12-10
-Energy Select Sector SPDR ETF (XLE) | 61,79 | −1,64 % | −1,66 % | −0,68 % | tendance | 2026-12-10
-Vanguard FTSE Emerging Markets ETF (VWO) | 52,70 | −2,70 % | −4,34 % | −6,71 % | tendance | 2026-12-10
-SPDR S&P 500 ETF (SPY) | 703,50 | −2,93 % | −4,83 % | −6,19 % | tendance | 2026-12-10
-Russell 2000 small-cap equity ETF (IWM) | 264,13 | −3,05 % | −4,55 % | −5,86 % | tendance | 2026-12-10
-Invesco Nasdaq 100 ETF (QQQ) | 632,60 | −3,23 % | −5,89 % | −6,25 % | tendance | 2026-12-10
-Developed markets ex-US equity ETF (EFA) | 98,50 | −3,24 % | −3,44 % | −5,62 % | tendance | 2026-12-10
-Vanguard FTSE Developed Markets ETF (VEA) | 65,86 | −3,33 % | −3,78 % | −5,05 % | tendance | 2026-12-10
-Emerging markets equity ETF (EEM) | 57,00 | −3,39 % | −5,86 % | −5,89 % | tendance | 2026-12-10
-Gold ETF (GLD) | 338,14 | −4,13 % | −1,37 % | −8,45 % | tendance | 2026-12-10
-Technology Select Sector SPDR ETF (XLK) | 154,20 | −4,15 % | −7,71 % | −8,71 % | tendance | 2026-12-10
+Invesco Nasdaq 100 ETF (QQQ) | 640,57 | +1,26 % | −2,11 % | −7,21 % | tendance | 2026-12-11
+Technology Select Sector SPDR ETF (XLK) | 156,07 | +1,21 % | −2,95 % | −10,49 % | tendance | 2026-12-11
+Gold ETF (GLD) | 340,79 | +0,78 % | −1,76 % | −6,68 % | tendance | 2026-12-11
+Vanguard FTSE Emerging Markets ETF (VWO) | 53,07 | +0,70 % | −2,16 % | −7,25 % | tendance | 2026-12-11
+Emerging markets equity ETF (EEM) | 57,30 | +0,53 % | −3,09 % | −7,64 % | tendance | 2026-12-11
+US Treasury 20+ year ETF (TLT) | 81,78 | +0,28 % | +1,58 % | +1,47 % | tendance | 2026-12-11
+SPDR S&P 500 ETF (SPY) | 705,29 | +0,25 % | −3,13 % | −7,18 % | tendance | 2026-12-11
+iShares 7–10 Year Treasury ETF (IEF) | 91,73 | +0,23 % | +0,94 % | +1,21 % | tendance | 2026-12-11
+High-yield corporate bond ETF (HYG) | 76,12 | +0,22 % | −0,30 % | −1,08 % | tendance | 2026-12-11
+Vanguard Total Bond Market ETF (BND) | 71,34 | +0,13 % | +0,61 % | +0,70 % | tendance | 2026-12-11
+iShares Core U.S. Aggregate Bond ETF (AGG) | 96,19 | +0,10 % | +0,64 % | +0,72 % | tendance | 2026-12-11
+Vanguard FTSE Developed Markets ETF (VEA) | 65,89 | +0,05 % | −3,00 % | −5,76 % | tendance | 2026-12-11
+Investment-grade corporate bond ETF (LQD) | 103,79 | +0,04 % | +0,53 % | +0,26 % | tendance | 2026-12-11
+Developed markets ex-US equity ETF (EFA) | 98,44 | −0,06 % | −3,07 % | −5,94 % | tendance | 2026-12-11
+Russell 2000 small-cap equity ETF (IWM) | 263,25 | −0,33 % | −4,55 % | −7,01 % | tendance | 2026-12-11
+Energy Select Sector SPDR ETF (XLE) | 58,82 | −4,81 % | −6,50 % | −7,18 % | tendance | 2026-12-11
 
-Sur les 16 ETF suivis, 5 progressent et 11 reculent sur la dernière séance ; la variation moyenne, non pondérée, ressort à −1,94 %. US Treasury 20+ year ETF mène le groupe (+0,59 %) et Technology Select Sector SPDR ETF ferme la marche (−4,15 %). Sur cinq séances, 5 sur 16 sont en hausse ; sur un mois, 5 sur 16.
+Sur les 16 ETF suivis, 13 progressent et 3 reculent sur la dernière séance ; la variation moyenne, non pondérée, ressort à +0,04 %. Invesco Nasdaq 100 ETF mène le groupe (+1,26 %) et Energy Select Sector SPDR ETF ferme la marche (−4,81 %). Sur cinq séances, 5 sur 16 sont en hausse ; sur un mois, 5 sur 16.
 
-Rotations sur cinq séances, lues par différence de performance : petites capitalisations face aux grandes : +0,28 point de pourcentage sur cinq séances (les petites valeurs, plus sensibles aux taux et au crédit, devancent le marché large) ; technologie face à l'énergie : −6,05 points de pourcentage sur cinq séances (l'énergie fait mieux que la technologie) ; émergents face aux pays développés hors États-Unis : −2,42 points de pourcentage sur cinq séances (les marchés développés sont préférés aux émergents) ; crédit à haut rendement face aux emprunts d'État : −1,75 point de pourcentage sur cinq séances (le crédit risqué sous-performe les emprunts d'État, signe de prudence) ; or face aux actions américaines : +3,46 points de pourcentage sur cinq séances (le refuge or devance les actions).
+Rotations sur cinq séances, lues par différence de performance : petites capitalisations face aux grandes : −1,42 point de pourcentage sur cinq séances (les grandes valeurs, jugées plus défensives, résistent mieux) ; technologie face à l'énergie : +3,55 points de pourcentage sur cinq séances (la croissance domine les cycliques de l'énergie) ; émergents face aux pays développés hors États-Unis : −0,02 point de pourcentage sur cinq séances (les marchés développés sont préférés aux émergents) ; crédit à haut rendement face aux emprunts d'État : −1,24 point de pourcentage sur cinq séances (le crédit risqué sous-performe les emprunts d'État, signe de prudence) ; or face aux actions américaines : +1,37 point de pourcentage sur cinq séances (le refuge or devance les actions).
 
 Aucune nouvelle suffisamment ciblée n'a été identifiée dans les flux collectés ; ce silence ne dit rien du risque.
 
@@ -426,21 +430,21 @@ Les fonds communs ne publient qu'une valeur liquidative par jour : leur variatio
 
 Instruments suivis
 Instrument | Dernier | 1 séance | 5 séances | 1 mois | 30 jours | Cours du
-Fidelity Total Bond Fund (FTBFX) | 9,2500 | +0,22 % | +0,76 % | +0,11 % | tendance | 2026-12-10
-Vanguard Wellington Fund (VWELX) | 45,61 | 0,00 % | −0,96 % | −2,33 % | tendance | 2026-12-10
-Vanguard Total Bond Market Index Fund Admiral Shares (VBTLX) | 9,3600 | 0,00 % | +0,54 % | −0,11 % | tendance | 2026-12-10
-Vanguard Emerging Markets Stock Index Fund Admiral Shares (VEMAX) | 44,94 | 0,00 % | −1,92 % | −4,06 % | tendance | 2026-12-10
-Vanguard Total Stock Market Index Fund Admiral Shares (VTSAX) | 174,26 | 0,00 % | −1,89 % | −3,11 % | tendance | 2026-12-10
-T. Rowe Price Capital Appreciation Fund (gestion active) (PRWCX) | 38,20 | −1,47 % | −2,45 % | −2,18 % | tendance | 2026-12-10
-Fidelity Balanced Fund (FBALX) | 30,89 | −1,69 % | −2,52 % | −3,44 % | tendance | 2026-12-10
-Fidelity 500 Index Fund (FXAIX) | 245,36 | −2,91 % | −4,83 % | −6,18 % | tendance | 2026-12-10
-Vanguard 500 Index Fund Admiral Shares (VFIAX) | 651,68 | −2,91 % | −4,82 % | −6,18 % | tendance | 2026-12-10
+Vanguard Emerging Markets Stock Index Fund Admiral Shares (VEMAX) | 44,10 | +0,85 % | −2,07 % | −7,47 % | tendance | 2026-12-11
+T. Rowe Price Capital Appreciation Fund (gestion active) (PRWCX) | 38,31 | +0,29 % | −1,62 % | −2,39 % | tendance | 2026-12-11
+Fidelity 500 Index Fund (FXAIX) | 246,06 | +0,29 % | −3,15 % | −7,12 % | tendance | 2026-12-11
+Vanguard 500 Index Fund Admiral Shares (VFIAX) | 653,54 | +0,29 % | −3,14 % | −7,12 % | tendance | 2026-12-11
+Vanguard Total Stock Market Index Fund Admiral Shares (VTSAX) | 169,58 | +0,25 % | −3,25 % | −6,91 % | tendance | 2026-12-11
+Vanguard Wellington Fund (VWELX) | 44,87 | +0,20 % | −1,79 % | −4,55 % | tendance | 2026-12-11
+Fidelity Balanced Fund (FBALX) | 30,95 | +0,19 % | −1,71 % | −3,79 % | tendance | 2026-12-11
+Fidelity Total Bond Fund (FTBFX) | 9,2600 | +0,11 % | +0,54 % | +0,33 % | tendance | 2026-12-11
+Vanguard Total Bond Market Index Fund Admiral Shares (VBTLX) | 9,3900 | +0,11 % | +0,54 % | +0,32 % | tendance | 2026-12-11
 
-Sur les 9 fonds suivis, 1 progressent et 4 reculent sur la dernière séance ; la variation moyenne, non pondérée, ressort à −0,97 %. Fidelity Total Bond Fund mène le groupe (+0,22 %) et Vanguard 500 Index Fund Admiral Shares ferme la marche (−2,91 %). Sur cinq séances, 2 sur 9 sont en hausse ; sur un mois, 1 sur 9.
+Sur les 9 fonds suivis, 9 progressent et 0 reculent sur la dernière séance ; la variation moyenne, non pondérée, ressort à +0,29 %. Vanguard Emerging Markets Stock Index Fund Admiral Shares mène le groupe (+0,85 %) et Vanguard Total Bond Market Index Fund Admiral Shares ferme la marche (+0,11 %). Sur cinq séances, 2 sur 9 sont en hausse ; sur un mois, 2 sur 9.
 
 Un fonds commun est valorisé une fois par jour, après la clôture américaine : sa variation de séance reflète la veille de bourse, et la date indiquée dans le tableau fait foi. Pour juger l'écart entre gestion indicielle et gestion active, comparer sur plusieurs mois plutôt que sur une journée.
 
-Contrôle de cohérence : le fonds indiciel VFIAX affiche −4,82 % sur cinq séances, l'ETF SPY −4,83 % : les deux répliquent le même indice, l'écart doit rester minime.
+Contrôle de cohérence : le fonds indiciel VFIAX affiche −3,14 % sur cinq séances, l'ETF SPY −3,13 % : les deux répliquent le même indice, l'écart doit rester minime.
 
 Aucune nouvelle suffisamment ciblée n'a été identifiée dans les flux collectés ; ce silence ne dit rien du risque.
 
@@ -451,10 +455,10 @@ SCÉNARIOS ET LISTE DE SURVEILLANCE
 Ces scénarios sont conditionnels : ils décrivent ce qu'il faudrait observer, pas ce qui va se produire. Les niveaux cités sont les niveaux actuels, utilisés comme repères d'invalidation.
 
 Scénario A — prolongement de la prudence
-Le scénario de baisse serait renforcé si le VIX dépasse durablement son niveau actuel de 26,2, si les rendements à 10 ans remontent au-dessus de 4,93 % et si le dollar se raffermit près ou au-dessus de 105,7. La confirmation la plus directe serait une nouvelle clôture des indices sous leurs récents creux ; sans ces confirmations, le biais reste une hypothèse et non un fait établi.
+Le scénario de baisse serait renforcé si le VIX dépasse durablement son niveau actuel de 23,2, si les rendements à 10 ans remontent au-dessus de 4,88 % et si le dollar se raffermit près ou au-dessus de 105,5. La confirmation la plus directe serait une nouvelle clôture des indices sous leurs récents creux ; sans ces confirmations, le biais reste une hypothèse et non un fait établi.
 
 Scénario B — rebond technique et retour au centre
-Le scénario de rebond gagnerait en crédibilité si le VIX repasse sous son niveau actuel de 26,2, si les rendements à 10 ans se détendent et si le S&P 500 reprend une partie de sa baisse. Un rebond isolé ne suffirait pas à établir la fin de la correction : il faudrait aussi observer une amélioration durable des clôtures et de la participation des marchés.
+Le scénario de rebond gagnerait en crédibilité si le VIX repasse sous son niveau actuel de 23,2, si les rendements à 10 ans se détendent et si le S&P 500 reprend une partie de sa baisse. Un rebond isolé ne suffirait pas à établir la fin de la correction : il faudrait aussi observer une amélioration durable des clôtures et de la participation des marchés.
 
 Scénario C — choc de volatilité
 Une surprise de taux, une tension géopolitique ou budgétaire, ou un événement de crédit fait bondir le VIX, rompt les corrélations habituelles et provoque un mouvement refuge (dollar, yen, franc suisse, or, emprunts d'État).
@@ -462,12 +466,12 @@ Une surprise de taux, une tension géopolitique ou budgétaire, ou un événemen
 Liste de surveillance :
 Liste de surveillance
 Instrument | Univers | Séance | Pourquoi le surveiller | Priorité
-AUD/USD (AUDUSD=X) | Devises | −1,67 % | Mouvement de 3,4 écart-type par rapport à sa volatilité habituelle | Élevée
-NZD/USD (NZDUSD=X) | Devises | −1,65 % | Mouvement de 3,0 écart-type par rapport à sa volatilité habituelle | Élevée
-GBP/USD (GBPUSD=X) | Devises | −1,14 % | Mouvement de 2,9 écart-type par rapport à sa volatilité habituelle | Élevée
-USD/CHF (USDCHF=X) | Devises | +1,33 % | Mouvement de 2,9 écart-type par rapport à sa volatilité habituelle | Élevée
-EUR/USD (EURUSD=X) | Devises | −1,11 % | Mouvement de 2,9 écart-type par rapport à sa volatilité habituelle | Élevée
-USD/CAD (USDCAD=X) | Devises | +0,84 % | Mouvement de 2,7 écart-type par rapport à sa volatilité habituelle | Élevée
+EUR/USD (EURUSD=X) | Devises | −1,19 % | Mouvement de 3,0 écart-type par rapport à sa volatilité habituelle | Élevée
+USD/CHF (USDCHF=X) | Devises | +1,36 % | Mouvement de 2,9 écart-type par rapport à sa volatilité habituelle | Élevée
+GBP/USD (GBPUSD=X) | Devises | −1,09 % | Mouvement de 2,8 écart-type par rapport à sa volatilité habituelle | Élevée
+Exxon Mobil (XOM) | Actions | −5,26 % | Mouvement de 2,8 écart-type par rapport à sa volatilité habituelle | Élevée
+Energy Select Sector SPDR ETF (XLE) | ETF | −4,81 % | Mouvement de 2,6 écart-type par rapport à sa volatilité habituelle | Élevée
+Wheat futures (ZW=F) | Matières premières | +3,51 % | Mouvement de 2,4 écart-type par rapport à sa volatilité habituelle | Élevée
 
 Il s'agit d'une liste de surveillance fondée sur l'amplitude des mouvements et l'agenda, pas d'un classement de signaux d'achat ou de vente. À la réouverture, confronter ce biais au prix, aux niveaux techniques et à la réaction effective du marché.
 
@@ -479,19 +483,19 @@ Un rapport n'a de valeur que s'il se mesure à la réalité. Chaque prévision e
 
 Résultats de l'audit
 Mesure | Résultat
-Scénarios S&P 500 du matin | 35 prévisions uniques toutes versions confondues ; 33 arrivées à échéance pour v2 ; 1 en attente ; 28 relances du même jour ignorées
+Scénarios S&P 500 du matin | 36 prévisions uniques toutes versions confondues ; 34 arrivées à échéance pour v2 ; 1 en attente ; 28 relances du même jour ignorées
 Version évaluée | v2 — les métriques principales ci-dessous excluent les autres versions
-Exactitude de la direction | 24,2 % (référence « toujours haussier » : 24,2 %)
-Score de Brier | 0,789 (référence climatologique : 0,650 ; compétence −0,21)
+Exactitude de la direction | 23,5 % (référence « toujours haussier » : 23,5 %)
+Score de Brier | 0,792 (référence climatologique : 0,645 ; compétence −0,23)
 Historique séparé — v1 | 1 cas ; exactitude 0,0 % ; Brier 1,085 ; non inclus dans les métriques principales
-Règle de momentum par actif, 1 séance | 1159 bonnes directions sur 3641 (31,8 %) ; toujours hausse : 27,2 % ; persistance : 34,5 % (3560 cas)
-Règle de momentum par actif, 5 séances | 976 bonnes directions sur 3253 (30,0 %) ; toujours hausse : 28,0 % ; persistance : 32,2 % (3172 cas)
+Règle de momentum par actif, 1 séance | 1197 bonnes directions sur 3738 (32,0 %) ; toujours hausse : 26,9 % ; persistance : 34,7 % (3657 cas)
+Règle de momentum par actif, 5 séances | 993 bonnes directions sur 3350 (29,6 %) ; toujours hausse : 27,7 % ; persistance : 32,0 % (3269 cas)
 
 > Les probabilités ne font pas mieux que la climatologie : elles ne doivent pas guider une décision. Une exactitude directionnelle seule ne prouve pas la rentabilité : coûts, régimes de marché et validation hors échantillon restent à examiner.
 
-Dernières erreurs à examiner : Exxon Mobil (1 séance(s), prévu neutre, réalisé baisse, −1,28 %) ; Meta Platforms (1 séance(s), prévu hausse, réalisé baisse, −1,39 %) ; Tesla (1 séance(s), prévu baisse, réalisé neutre, −2,00 %).
+Dernières erreurs à examiner : Dow Jones (1 séance(s), prévu baisse, réalisé neutre, −0,70 %) ; Nasdaq Composite (1 séance(s), prévu baisse, réalisé neutre, +0,13 %) ; S&P 500 (1 séance(s), prévu baisse, réalisé neutre, −0,25 %).
 
-Plusieurs versions de la règle coexistent dans l'historique (v1 : 1 cas, v2 : 33 cas) ; leurs résultats ne doivent pas être mélangés.
+Plusieurs versions de la règle coexistent dans l'historique (v1 : 1 cas, v2 : 34 cas) ; leurs résultats ne doivent pas être mélangés.
 
 
 DONNÉES, SOURCES ET LIMITES
