@@ -15783,3 +15783,100 @@ run_time_utc,report_type,ticker,name,asset_class,price,daily_pct,five_day_pct,on
 2026-12-15T07:54:12+00:00,update,^DJI,Dow Jones,US equity index,48499.5508,-1.01,-3.81,-7.26,33.03,-3.37,-5.48,23.57,Baisse / sous les MM20 et MM50,2026-12-14,Aucun extrême RSI détecté
 2026-12-15T07:54:12+00:00,update,^IXIC,Nasdaq Composite,US equity index,23308.75,-1.18,-2.17,-8.11,38.99,-2.96,-7.9,37.25,Baisse / sous les MM20 et MM50,2026-12-14,Aucun extrême RSI détecté
 2026-12-15T07:54:12+00:00,update,^GSPC,S&P 500,US equity index,6984.5801,-1.15,-3.29,-8.01,33.95,-3.51,-6.81,27.94,Baisse / sous les MM20 et MM50,2026-12-14,Aucun extrême RSI détecté
+2026-12-15T13:31:41+00:00,audit,KC=F,Coffee futures,Agricultural commodity,274.6,-1.47,0.35,-1.45,46.24,-0.45,-3.69,28.17,Baisse / sous les MM20 et MM50,2026-12-15,Aucun extrême RSI détecté
+2026-12-15T13:31:41+00:00,audit,ZC=F,Corn futures,Agricultural commodity,445.25,4.7,1.89,-0.06,51.51,1.31,-1.63,22.31,Mixte / tendance à confirmer,2026-12-15,Aucun extrême RSI détecté
+2026-12-15T13:31:41+00:00,audit,ZS=F,Soybean futures,Agricultural commodity,1243.5,-0.84,-1.66,0.04,47.17,-0.49,-0.11,15.93,Baisse / sous les MM20 et MM50,2026-12-15,Aucun extrême RSI détecté
+2026-12-15T13:31:41+00:00,audit,ZW=F,Wheat futures,Agricultural commodity,552.5,4.49,-0.14,-6.87,40.79,-1.41,-8.06,24.61,Baisse / sous les MM20 et MM50,2026-12-15,Aucun extrême RSI détecté
+2026-12-15T13:31:41+00:00,audit,005930.KS,Samsung Electronics,Asian equity,171700.0,-2.17,-8.18,-12.75,37.78,-7.13,-16.73,67.9,Baisse / sous les MM20 et MM50,2026-12-15,Aucun extrême RSI détecté
+2026-12-15T13:31:41+00:00,audit,TSM,TSMC (ADR),Asian equity,323.2,-2.35,-4.87,-20.05,37.7,-7.7,-17.75,77.31,Baisse / sous les MM20 et MM50,2026-12-14,Aucun extrême RSI détecté
+2026-12-15T13:31:41+00:00,audit,0700.HK,Tencent,Asian equity,345.4,-1.65,-1.14,-11.53,40.56,-0.48,-9.43,39.66,Baisse / sous les MM20 et MM50,2026-12-15,Aucun extrême RSI détecté
+2026-12-15T13:31:41+00:00,audit,7203.T,Toyota Motor,Asian equity,3429.0,-0.61,0.29,0.32,56.39,0.79,5.83,56.07,Hausse / au-dessus des MM20 et MM50,2026-12-15,Aucun extrême RSI détecté
+2026-12-15T13:31:41+00:00,audit,^AXJO,S&P/ASX 200,Australian equity index,8838.2998,-0.31,-3.26,-2.28,43.4,-0.72,-0.58,16.35,Baisse / sous les MM20 et MM50,2026-12-15,Aucun extrême RSI détecté
+2026-12-15T13:31:41+00:00,audit,FBALX,Fidelity Balanced Fund,Balanced mutual fund,30.77,-0.58,-1.72,-3.9,35.5,-1.67,-3.57,16.06,Baisse / sous les MM20 et MM50,2026-12-14,Aucun extrême RSI détecté
+2026-12-15T13:31:41+00:00,audit,PRWCX,T. Rowe Price Capital Appreciation Fund (gestion active),Balanced mutual fund,38.16,-0.39,-1.42,-2.4,41.05,-0.98,-1.86,15.11,Baisse / sous les MM20 et MM50,2026-12-14,Aucun extrême RSI détecté
+2026-12-15T13:31:41+00:00,audit,VWELX,Vanguard Wellington Fund,Balanced mutual fund,44.59,-0.62,-1.89,-4.8,35.15,-1.95,-3.86,17.36,Baisse / sous les MM20 et MM50,2026-12-14,Aucun extrême RSI détecté
+2026-12-15T13:31:41+00:00,audit,LQD,Investment-grade corporate bond ETF,Bond ETF,104.0,0.2,0.77,1.35,61.89,0.74,1.03,5.64,Hausse / au-dessus des MM20 et MM50,2026-12-14,Aucun extrême RSI détecté
+2026-12-15T13:31:41+00:00,audit,TLT,US Treasury 20+ year ETF,Bond ETF,82.34,0.68,2.12,3.7,63.96,2.05,2.87,11.61,Hausse / au-dessus des MM20 et MM50,2026-12-14,Aucun extrême RSI détecté
+2026-12-15T13:31:41+00:00,audit,BND,Vanguard Total Bond Market ETF,Bond ETF,71.51,0.24,0.82,1.58,65.25,0.8,1.21,4.71,Hausse / au-dessus des MM20 et MM50,2026-12-14,Aucun extrême RSI détecté
+2026-12-15T13:31:41+00:00,audit,IEF,iShares 7–10 Year Treasury ETF,Bond ETF,92.03,0.33,1.17,2.36,65.34,1.13,1.77,6.55,Hausse / au-dessus des MM20 et MM50,2026-12-14,Aucun extrême RSI détecté
+2026-12-15T13:31:41+00:00,audit,AGG,iShares Core U.S. Aggregate Bond ETF,Bond ETF,96.42,0.24,0.84,1.62,64.94,0.82,1.25,4.98,Hausse / au-dessus des MM20 et MM50,2026-12-14,Aucun extrême RSI détecté
+2026-12-15T13:31:41+00:00,audit,ZN=F,US Treasury 10-year note futures,Bond futures,106.8594,-0.15,0.69,1.59,57.89,0.46,0.81,5.69,Hausse / au-dessus des MM20 et MM50,2026-12-15,Aucun extrême RSI détecté
+2026-12-15T13:31:41+00:00,audit,ZB=F,US Treasury bond futures,Bond futures,108.0625,-0.6,1.02,2.64,56.45,0.74,1.43,9.97,Hausse / au-dessus des MM20 et MM50,2026-12-15,Aucun extrême RSI détecté
+2026-12-15T13:31:41+00:00,audit,FTBFX,Fidelity Total Bond Fund,Bond mutual fund,9.28,0.22,0.65,1.47,63.15,0.77,1.18,4.79,Hausse / au-dessus des MM20 et MM50,2026-12-14,Aucun extrême RSI détecté
+2026-12-15T13:31:41+00:00,audit,VBTLX,Vanguard Total Bond Market Index Fund Admiral Shares,Bond mutual fund,9.41,0.21,0.64,1.54,63.08,0.78,1.19,4.91,Hausse / au-dessus des MM20 et MM50,2026-12-14,Aucun extrême RSI détecté
+2026-12-15T13:31:41+00:00,audit,^GSPTSE,S&P/TSX Composite,Canadian equity index,34394.0,-0.92,-2.56,-4.74,40.83,-1.06,-2.98,20.55,Baisse / sous les MM20 et MM50,2026-12-14,Aucun extrême RSI détecté
+2026-12-15T13:31:41+00:00,audit,BZ=F,Brent crude oil futures,Commodity,82.62,-2.55,-8.96,-13.79,28.27,-9.38,-16.76,44.36,Baisse / sous les MM20 et MM50,2026-12-15,RSI faible
+2026-12-15T13:31:41+00:00,audit,HG=F,Copper futures,Commodity,5.281,0.88,-4.03,-13.13,32.89,-4.21,-13.09,31.59,Baisse / sous les MM20 et MM50,2026-12-15,Aucun extrême RSI détecté
+2026-12-15T13:31:41+00:00,audit,GC=F,Gold futures,Commodity,3727.1001,1.02,-1.84,-4.1,44.67,0.72,-4.97,30.42,Mixte / tendance à confirmer,2026-12-15,Aucun extrême RSI détecté
+2026-12-15T13:31:41+00:00,audit,NG=F,Natural gas futures,Commodity,3.916,-0.58,8.57,21.24,66.19,10.75,21.08,58.23,Hausse / au-dessus des MM20 et MM50,2026-12-15,Aucun extrême RSI détecté
+2026-12-15T13:31:41+00:00,audit,SI=F,Silver futures,Commodity,43.19,3.5,-3.86,-11.91,41.29,-1.11,-13.77,55.18,Baisse / sous les MM20 et MM50,2026-12-15,Aucun extrême RSI détecté
+2026-12-15T13:31:41+00:00,audit,CL=F,WTI crude oil futures,Commodity,77.02,-0.64,-6.4,-13.03,32.72,-6.55,-14.27,43.16,Baisse / sous les MM20 et MM50,2026-12-15,Aucun extrême RSI détecté
+2026-12-15T13:31:41+00:00,audit,HYG,High-yield corporate bond ETF,Credit ETF,76.1,-0.03,-0.08,-0.63,44.1,-0.12,-0.36,4.09,Baisse / sous les MM20 et MM50,2026-12-14,Aucun extrême RSI détecté
+2026-12-15T13:31:41+00:00,audit,BTC-USD,Bitcoin,Crypto,45675.6289,-0.05,-2.56,-23.55,29.53,-11.37,-27.45,67.87,Baisse / sous les MM20 et MM50,2026-12-15,RSI faible
+2026-12-15T13:31:41+00:00,audit,ETH-USD,Ethereum,Crypto,1397.4,1.01,-3.5,-16.71,32.65,-8.03,-23.17,60.18,Baisse / sous les MM20 et MM50,2026-12-15,Aucun extrême RSI détecté
+2026-12-15T13:31:41+00:00,audit,SOL-USD,Solana,Crypto,56.24,0.8,-2.83,-19.24,31.07,-11.21,-25.17,67.53,Baisse / sous les MM20 et MM50,2026-12-15,Aucun extrême RSI détecté
+2026-12-15T13:31:41+00:00,audit,XRP-USD,XRP,Crypto,0.7545,1.28,-3.33,-18.38,31.16,-9.56,-23.62,57.81,Baisse / sous les MM20 et MM50,2026-12-15,Aucun extrême RSI détecté
+2026-12-15T13:31:41+00:00,audit,EFA,Developed markets ex-US equity ETF,ETF,97.53,-0.92,-3.93,-6.23,34.78,-2.6,-4.57,23.02,Baisse / sous les MM20 et MM50,2026-12-14,Aucun extrême RSI détecté
+2026-12-15T13:31:41+00:00,audit,EEM,Emerging markets equity ETF,ETF,56.46,-1.47,-2.71,-7.65,40.41,-2.71,-7.55,41.76,Baisse / sous les MM20 et MM50,2026-12-14,Aucun extrême RSI détecté
+2026-12-15T13:31:41+00:00,audit,GLD,Gold ETF,ETF,335.36,-1.59,-3.18,-5.5,42.13,-0.94,-6.6,32.21,Baisse / sous les MM20 et MM50,2026-12-14,Aucun extrême RSI détecté
+2026-12-15T13:31:41+00:00,audit,QQQ,Invesco Nasdaq 100 ETF,ETF,631.8,-1.37,-1.92,-8.19,40.66,-2.64,-7.95,41.74,Baisse / sous les MM20 et MM50,2026-12-14,Aucun extrême RSI détecté
+2026-12-15T13:31:41+00:00,audit,IWM,Russell 2000 small-cap equity ETF,ETF,260.92,-0.89,-3.88,-6.29,36.21,-3.18,-4.97,27.42,Baisse / sous les MM20 et MM50,2026-12-14,Aucun extrême RSI détecté
+2026-12-15T13:31:41+00:00,audit,SPY,SPDR S&P 500 ETF,ETF,697.43,-1.11,-3.29,-7.88,34.1,-3.46,-6.7,27.93,Baisse / sous les MM20 et MM50,2026-12-14,Aucun extrême RSI détecté
+2026-12-15T13:31:41+00:00,audit,VEA,Vanguard FTSE Developed Markets ETF,ETF,65.19,-1.06,-3.84,-6.11,36.69,-2.35,-4.9,25.2,Baisse / sous les MM20 et MM50,2026-12-14,Aucun extrême RSI détecté
+2026-12-15T13:31:41+00:00,audit,VWO,Vanguard FTSE Emerging Markets ETF,ETF,52.43,-1.21,-1.96,-7.09,39.39,-2.37,-6.36,31.9,Baisse / sous les MM20 et MM50,2026-12-14,Aucun extrême RSI détecté
+2026-12-15T13:31:41+00:00,audit,YM=F,Dow Jones E-mini futures,Equity index futures,49204.0,1.33,-3.1,-6.13,39.4,-1.84,-4.27,24.19,Baisse / sous les MM20 et MM50,2026-12-15,Aucun extrême RSI détecté
+2026-12-15T13:31:41+00:00,audit,NQ=F,Nasdaq 100 E-mini futures,Equity index futures,26538.5,2.12,-0.65,-5.34,45.22,-0.52,-6.01,41.11,Baisse / sous les MM20 et MM50,2026-12-15,Aucun extrême RSI détecté
+2026-12-15T13:31:41+00:00,audit,RTY=F,Russell 2000 E-mini futures,Equity index futures,2658.8,1.36,-2.22,-4.96,41.04,-1.79,-3.85,27.33,Baisse / sous les MM20 et MM50,2026-12-15,Aucun extrême RSI détecté
+2026-12-15T13:31:41+00:00,audit,ES=F,S&P 500 E-mini futures,Equity index futures,7108.0,1.66,-2.11,-6.26,40.32,-1.75,-5.33,28.14,Baisse / sous les MM20 et MM50,2026-12-15,Aucun extrême RSI détecté
+2026-12-15T13:31:41+00:00,audit,ASML.AS,ASML,European equity,1203.2,-0.94,-1.62,-7.91,43.29,-0.95,-10.58,61.7,Baisse / sous les MM20 et MM50,2026-12-15,Aucun extrême RSI détecté
+2026-12-15T13:31:41+00:00,audit,MC.PA,LVMH,European equity,375.7,-1.27,-4.9,-5.69,37.48,-3.6,-3.42,24.71,Baisse / sous les MM20 et MM50,2026-12-15,Aucun extrême RSI détecté
+2026-12-15T13:31:41+00:00,audit,SAP.DE,SAP,European equity,185.28,0.68,-2.96,-13.18,40.38,-2.0,-7.01,32.91,Baisse / sous les MM20 et MM50,2026-12-15,Aucun extrême RSI détecté
+2026-12-15T13:31:41+00:00,audit,TTE.PA,TotalEnergies,European equity,74.13,-2.46,-7.87,-9.55,31.35,-6.06,-7.49,23.7,Baisse / sous les MM20 et MM50,2026-12-15,Aucun extrême RSI détecté
+2026-12-15T13:31:41+00:00,audit,^STOXX50E,Euro Stoxx 50,European equity index,6034.75,-0.67,-2.25,-4.94,41.66,-1.09,-2.1,19.87,Baisse / sous les MM20 et MM50,2026-12-15,Aucun extrême RSI détecté
+2026-12-15T13:31:41+00:00,audit,AUDUSD=X,AUD/USD,FX,0.6445,-1.2,-2.05,-4.93,22.56,-2.51,-5.47,8.53,Baisse / sous les MM20 et MM50,2026-12-15,RSI faible
+2026-12-15T13:31:41+00:00,audit,EURGBP=X,EUR/GBP,FX,0.837,0.26,0.08,0.35,53.75,0.22,-0.05,2.56,Mixte / tendance à confirmer,2026-12-15,Aucun extrême RSI détecté
+2026-12-15T13:31:41+00:00,audit,EURUSD=X,EUR/USD,FX,1.0738,-0.44,-1.23,-2.6,28.34,-1.39,-2.94,6.24,Baisse / sous les MM20 et MM50,2026-12-15,RSI faible
+2026-12-15T13:31:41+00:00,audit,GBPUSD=X,GBP/USD,FX,1.2824,-0.72,-1.34,-2.97,26.65,-1.63,-2.91,6.29,Baisse / sous les MM20 et MM50,2026-12-15,RSI faible
+2026-12-15T13:31:41+00:00,audit,NZDUSD=X,NZD/USD,FX,0.5354,-0.63,-0.84,-3.15,34.44,-1.46,-3.45,9.09,Baisse / sous les MM20 et MM50,2026-12-15,Aucun extrême RSI détecté
+2026-12-15T13:31:41+00:00,audit,DX-Y.NYB,US Dollar Index,FX,106.043,0.12,1.24,2.55,73.97,1.38,2.82,5.66,Hausse / au-dessus des MM20 et MM50,2026-12-15,RSI élevé
+2026-12-15T13:31:41+00:00,audit,USDCAD=X,USD/CAD,FX,1.4419,0.28,1.18,1.06,66.7,0.85,1.6,4.9,Hausse / au-dessus des MM20 et MM50,2026-12-15,Aucun extrême RSI détecté
+2026-12-15T13:31:41+00:00,audit,USDCHF=X,USD/CHF,FX,0.8686,0.7,1.91,3.52,74.6,2.49,4.0,7.1,Hausse / au-dessus des MM20 et MM50,2026-12-15,RSI élevé
+2026-12-15T13:31:41+00:00,audit,USDCNY=X,USD/CNY,FX,6.6882,0.15,0.33,0.26,65.75,0.29,0.2,1.69,Hausse / au-dessus des MM20 et MM50,2026-12-15,Aucun extrême RSI détecté
+2026-12-15T13:31:41+00:00,audit,USDINR=X,USD/INR,FX,91.99,-0.42,-0.8,-2.39,37.37,-0.78,-2.18,6.41,Baisse / sous les MM20 et MM50,2026-12-15,Aucun extrême RSI détecté
+2026-12-15T13:31:41+00:00,audit,USDJPY=X,USD/JPY,FX,162.004,0.37,1.04,1.39,71.04,1.14,1.89,4.62,Hausse / au-dessus des MM20 et MM50,2026-12-15,RSI élevé
+2026-12-15T13:31:41+00:00,audit,^FCHI,CAC 40,French equity index,8171.7798,-0.54,-1.67,-2.16,47.95,-0.25,1.12,15.27,Mixte / tendance à confirmer,2026-12-15,Aucun extrême RSI détecté
+2026-12-15T13:31:41+00:00,audit,^GDAXI,DAX 40,German equity index,25211.3906,-0.58,-2.13,-5.22,42.89,-0.98,-1.69,20.08,Baisse / sous les MM20 et MM50,2026-12-15,Aucun extrême RSI détecté
+2026-12-15T13:31:41+00:00,audit,^HSI,Hang Seng,Hong Kong equity index,22126.3594,-0.92,-1.89,-6.85,36.98,-1.59,-5.02,19.81,Baisse / sous les MM20 et MM50,2026-12-15,Aucun extrême RSI détecté
+2026-12-15T13:31:41+00:00,audit,^VIX,VIX volatility index,Implied volatility,23.31,-5.28,6.78,1.75,51.13,-3.62,11.12,291.16,Mixte / tendance à confirmer,2026-12-15,Aucun extrême RSI détecté
+2026-12-15T13:31:41+00:00,audit,^NSEI,Nifty 50,Indian equity index,25900.5996,-0.12,-0.13,3.01,61.83,0.6,6.51,16.59,Hausse / au-dessus des MM20 et MM50,2026-12-15,Aucun extrême RSI détecté
+2026-12-15T13:31:41+00:00,audit,^N225,Nikkei 225,Japanese equity index,58198.2109,-0.83,-3.02,-4.82,43.14,-1.48,-6.32,36.58,Baisse / sous les MM20 et MM50,2026-12-15,Aucun extrême RSI détecté
+2026-12-15T13:31:41+00:00,audit,FXAIX,Fidelity 500 Index Fund,Mutual fund,243.23,-1.15,-3.28,-7.87,34.18,-3.45,-6.68,27.9,Baisse / sous les MM20 et MM50,2026-12-14,Aucun extrême RSI détecté
+2026-12-15T13:31:41+00:00,audit,VFIAX,Vanguard 500 Index Fund Admiral Shares,Mutual fund,646.01,-1.15,-3.28,-7.87,34.18,-3.46,-6.68,27.92,Baisse / sous les MM20 et MM50,2026-12-14,Aucun extrême RSI détecté
+2026-12-15T13:31:41+00:00,audit,VEMAX,Vanguard Emerging Markets Stock Index Fund Admiral Shares,Mutual fund,43.54,-1.27,-2.03,-7.16,39.36,-2.3,-6.43,29.93,Baisse / sous les MM20 et MM50,2026-12-14,Aucun extrême RSI détecté
+2026-12-15T13:31:41+00:00,audit,VTSAX,Vanguard Total Stock Market Index Fund Admiral Shares,Mutual fund,167.71,-1.1,-3.26,-7.51,34.71,-3.28,-6.29,27.63,Baisse / sous les MM20 et MM50,2026-12-14,Aucun extrême RSI détecté
+2026-12-15T13:31:41+00:00,audit,^TNX,US 10-year Treasury yield,Rates,4.859,-0.49,-2.9,-4.78,38.53,-2.46,-3.44,18.95,Baisse / sous les MM20 et MM50,2026-12-14,Aucun extrême RSI détecté
+2026-12-15T13:31:41+00:00,audit,^IRX,US 13-week Treasury bill yield,Rates,4.263,0.42,0.73,3.27,76.11,1.78,3.9,8.93,Hausse / au-dessus des MM20 et MM50,2026-12-14,RSI élevé
+2026-12-15T13:31:41+00:00,audit,^TYX,US 30-year Treasury yield,Rates,5.242,-0.47,-2.31,-3.52,38.25,-2.0,-2.75,14.5,Baisse / sous les MM20 et MM50,2026-12-14,Aucun extrême RSI détecté
+2026-12-15T13:31:41+00:00,audit,^FVX,US 5-year Treasury yield,Rates,4.705,-0.61,-2.73,-4.85,41.19,-2.14,-2.85,21.81,Baisse / sous les MM20 et MM50,2026-12-14,Aucun extrême RSI détecté
+2026-12-15T13:31:41+00:00,audit,XLE,Energy Select Sector SPDR ETF,Sector ETF,58.28,-0.92,-6.74,-9.4,30.73,-5.56,-9.34,28.95,Baisse / sous les MM20 et MM50,2026-12-14,Aucun extrême RSI détecté
+2026-12-15T13:31:41+00:00,audit,XLK,Technology Select Sector SPDR ETF,Sector ETF,153.19,-1.85,-2.57,-11.84,38.9,-4.18,-12.23,52.87,Baisse / sous les MM20 et MM50,2026-12-14,Aucun extrême RSI détecté
+2026-12-15T13:31:41+00:00,audit,^KS11,KOSPI,South Korean equity index,5010.04,-2.36,-5.97,-1.77,43.59,-1.86,-8.25,56.78,Baisse / sous les MM20 et MM50,2026-12-15,Aucun extrême RSI détecté
+2026-12-15T13:31:41+00:00,audit,^FTSE,FTSE 100,UK equity index,10673.7002,-0.78,-2.54,-1.91,44.61,-0.41,-0.47,14.31,Baisse / sous les MM20 et MM50,2026-12-15,Aucun extrême RSI détecté
+2026-12-15T13:31:41+00:00,audit,GOOGL,Alphabet,US equity,266.59,-0.84,-7.35,-10.68,36.11,-5.07,-12.11,41.42,Baisse / sous les MM20 et MM50,2026-12-14,Aucun extrême RSI détecté
+2026-12-15T13:31:41+00:00,audit,AMZN,Amazon,US equity,253.28,0.35,-0.78,-5.29,47.46,-1.04,-1.27,40.0,Baisse / sous les MM20 et MM50,2026-12-14,Aucun extrême RSI détecté
+2026-12-15T13:31:41+00:00,audit,AAPL,Apple,US equity,332.67,-1.77,-4.8,-6.26,36.3,-4.73,-3.8,26.38,Baisse / sous les MM20 et MM50,2026-12-14,Aucun extrême RSI détecté
+2026-12-15T13:31:41+00:00,audit,BAC,Bank of America,US equity,44.26,-2.36,-4.9,-11.78,22.72,-6.69,-10.79,25.37,Baisse / sous les MM20 et MM50,2026-12-14,RSI faible
+2026-12-15T13:31:41+00:00,audit,AVGO,Broadcom,US equity,348.12,-0.76,12.22,-4.46,56.4,6.53,4.08,78.19,Hausse / au-dessus des MM20 et MM50,2026-12-14,Aucun extrême RSI détecté
+2026-12-15T13:31:41+00:00,audit,CAT,Caterpillar,US equity,532.2,0.42,-5.59,-12.07,36.64,-4.68,-16.72,56.41,Baisse / sous les MM20 et MM50,2026-12-14,Aucun extrême RSI détecté
+2026-12-15T13:31:41+00:00,audit,COST,Costco,US equity,1036.5601,-1.17,-5.49,-2.43,42.44,-3.9,1.78,21.27,Mixte / tendance à confirmer,2026-12-14,Aucun extrême RSI détecté
+2026-12-15T13:31:41+00:00,audit,LLY,Eli Lilly,US equity,1363.35,-0.84,-4.56,-4.36,46.65,-2.09,1.99,27.59,Mixte / tendance à confirmer,2026-12-14,Aucun extrême RSI détecté
+2026-12-15T13:31:41+00:00,audit,XOM,Exxon Mobil,US equity,151.23,-0.86,-6.73,-10.36,29.41,-5.78,-9.89,28.94,Baisse / sous les MM20 et MM50,2026-12-14,RSI faible
+2026-12-15T13:31:41+00:00,audit,JPM,JPMorgan Chase,US equity,294.09,-2.91,-6.57,-14.21,25.41,-7.31,-10.66,28.53,Baisse / sous les MM20 et MM50,2026-12-14,RSI faible
+2026-12-15T13:31:41+00:00,audit,META,Meta Platforms,US equity,659.14,-4.03,1.39,5.78,54.6,4.83,1.0,48.17,Hausse / au-dessus des MM20 et MM50,2026-12-14,Aucun extrême RSI détecté
+2026-12-15T13:31:41+00:00,audit,MSFT,Microsoft,US equity,428.19,-2.66,-6.62,-17.97,29.12,-10.26,-15.81,39.81,Baisse / sous les MM20 et MM50,2026-12-14,RSI faible
+2026-12-15T13:31:41+00:00,audit,NVDA,Nvidia,US equity,123.62,-3.07,-5.54,-25.5,31.12,-13.92,-32.22,116.53,Baisse / sous les MM20 et MM50,2026-12-14,Aucun extrême RSI détecté
+2026-12-15T13:31:41+00:00,audit,TSLA,Tesla,US equity,362.57,3.84,-1.51,-8.78,43.97,-5.26,-5.05,71.93,Baisse / sous les MM20 et MM50,2026-12-14,Aucun extrême RSI détecté
+2026-12-15T13:31:41+00:00,audit,WMT,Walmart,US equity,122.6,-1.26,-2.29,-2.65,41.23,-3.7,0.1,22.93,Mixte / tendance à confirmer,2026-12-14,Aucun extrême RSI détecté
+2026-12-15T13:31:41+00:00,audit,^DJI,Dow Jones,US equity index,48499.5508,-1.01,-3.81,-7.26,33.03,-3.37,-5.48,23.57,Baisse / sous les MM20 et MM50,2026-12-14,Aucun extrême RSI détecté
+2026-12-15T13:31:41+00:00,audit,^IXIC,Nasdaq Composite,US equity index,23308.75,-1.18,-2.17,-8.11,38.99,-2.96,-7.9,37.25,Baisse / sous les MM20 et MM50,2026-12-14,Aucun extrême RSI détecté
+2026-12-15T13:31:41+00:00,audit,^GSPC,S&P 500,US equity index,6984.5801,-1.15,-3.29,-8.01,33.95,-3.51,-6.81,27.94,Baisse / sous les MM20 et MM50,2026-12-14,Aucun extrême RSI détecté
